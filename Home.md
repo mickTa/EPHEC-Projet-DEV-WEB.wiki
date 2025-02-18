@@ -8,7 +8,7 @@
 | Sydney TEXIER     | MrNobody005    | [Lien US]              | [Lien US]                  |
 | Charlie AUBOURG   | CharlieAubourg1| [Lien US]              | [Lien US]                  |
 | Bogomir STOYANOV  | bogogod        | [Lien US]              | [Lien US]                  |
-| Jérémie MUCHEMBLED| bogogod        | [Lien US]              | [Lien US]                  |
+| Jérémie MUCHEMBLED| jeremie-78     | [Lien US]              | [Lien US]                  |
 
 ## Description du projet
 
