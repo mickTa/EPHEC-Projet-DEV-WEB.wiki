@@ -7,8 +7,8 @@
 | Mickaël TALIDEC   | mickTa         | [Lien US]              | [Lien US]                  |
 | Sydney TEXIER     | MrNobody005    | [Lien US]              | [Lien US]                  |
 | Charlie AUBOURG   | CharlieAubourg1| [Lien US]              | [Lien US]                  |
-| Bogomir STOYANOV  | [pseudo]       | [Lien US]              | [Lien US]                  |
-| Jérémie MUCHEMBLED| [pseudo]       | [Lien US]              | [Lien US]                  |
+| Bogomir STOYANOV  | bogogod        | [Lien US]              | [Lien US]                  |
+| Jérémie MUCHEMBLED| bogogod        | [Lien US]              | [Lien US]                  |
 
 ## Description du projet
 
