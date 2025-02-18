@@ -1,23 +1,23 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe G03- Projet App mobile de gestion d'événement
 
 ## Membres du groupe
 
-| Nom          | Pseudo Github | US personnelle décrite |  US personelle implémentée |
-| ------------ | ------------- | ---------------------- | -------------------------- |
-| [nom étud 1] | [pseudo]      | [Lien US]              | [Lien US]                  |
-| [nom étud 2] | [pseudo]      | [Lien US]              | [Lien US]                  |
-| [nom étud 3] | [pseudo]      | [Lien US]              | [Lien US]                  |
-| [nom étud 4] | [pseudo]      | [Lien US]              | [Lien US]                  |
+| Nom               | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
+| ----------------- | -------------- | ---------------------- | -------------------------- |
+| Mickaël TALIDEC   | mickTa         | [Lien US]              | [Lien US]                  |
+| Sydney TEXIER     | MrNobody005    | [Lien US]              | [Lien US]                  |
+| Charlie AUBOURG   | CharlieAubourg1| [Lien US]              | [Lien US]                  |
+| Bogomir STOYANOV  | [pseudo]       | [Lien US]              | [Lien US]                  |
+| Jérémie MUCHEMBLED| [pseudo]       | [Lien US]              | [Lien US]                  |
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible. Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Création d'une app mobile pour gérer des événements(festivals, spectacles etc) avec un portefeuille en ligne sous forme de QRCode pour payer les consos/mersh d'un event une fois sur place
 
 ## Technologies choisies
 
-- Backend :
-- Frontend :
-- ...
+- Backend : Node.js, PostgreSQL
+- Frontend : React native
 
 ## Site du projet
 
