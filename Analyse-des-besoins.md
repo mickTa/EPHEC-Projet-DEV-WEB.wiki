@@ -58,7 +58,6 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 - Expérience utilisateur améliorée avec une solution tout-en-un.
 
 ## 2.5. Contraintes 
-- **Technologies** : Application mobile (React Native), backend (PostgreSQL, Node.js).
 - **Performance** : Traitement des paiements en un temps très court.
 - **Budget** : Limitation sur le coût d'hébergement et de maintenance.
 - **Sécurité** : Respect des normes de sécurité des paiements .
