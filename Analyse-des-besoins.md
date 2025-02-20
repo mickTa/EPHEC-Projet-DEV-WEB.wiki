@@ -15,7 +15,7 @@
 # 1. Description du Client
 
 ## 1.1 Présentation du client 
-Le client est une entreprise organisatrice d'événements culturels et festifs, tels que des festivals, des concerts et des spectacles. Elle cherche à moderniser l'expérience des participants en simplifiant les paiements sur place et en améliorant la gestion des événements. 
+
 
 ## 1.2 Contacts avec le client
 
@@ -36,7 +36,7 @@ Le client est une entreprise organisatrice d'événements culturels et festifs, 
 # 2. Description du Projet
 
 ## 2.1 Contexte
-Les paiements lors des événements sont souvent fastidieux, générant des files d'attente et des problèmes de gestion de la monnaie. Les organisateurs souhaitent une solution numérique fluide pour améliorer l'expérience utilisateur et optimiser la logistique sur place.
+Les paiements lors des événements sont souvent fastidieux, générant des files d'attente et des problèmes de gestion de la monnaie. C'est pour cela qu'il est préférable d'utiliser une solution numérique fluide pour améliorer l'expérience utilisateur et optimiser la logistique sur place.
 
 ## 2.2. Description du besoin 
 Le client a besoin d'une application mobile permettant aux participants :  
@@ -48,7 +48,7 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 
 ## 2.3. Solution imaginée avec le client 
 - Une application mobile intuitive pour Android et iOS.
-- Un portefeuille numérique rechargeable avec divers moyens de paiement.
+- Un portefeuille numérique rechargeable.
 - Un système de QR Code permettant des paiements instantanés.
 - Une interface pour les organisateurs permettant le suivi des transactions.
 
@@ -58,7 +58,7 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 - Expérience utilisateur améliorée avec une solution tout-en-un.
 
 ## 2.5. Contraintes 
-- **Technologies** : Application mobile (React Native), backend sécurisé.
+- **Technologies** : Application mobile (React Native), backend (PostgreSQL, Node.js).
 - **Performance** : Traitement des paiements en un temps très court.
 - **Budget** : Limitation sur le coût d'hébergement et de maintenance.
 - **Langues** : Version française en priorité, puis anglaise.
