@@ -61,7 +61,6 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 - **Technologies** : Application mobile (React Native), backend (PostgreSQL, Node.js).
 - **Performance** : Traitement des paiements en un temps très court.
 - **Budget** : Limitation sur le coût d'hébergement et de maintenance.
-- **Langues** : Version française en priorité, puis anglaise.
 - **Sécurité** : Respect des normes de sécurité des paiements .
 
 ## 2.6. Alternatives existantes 
