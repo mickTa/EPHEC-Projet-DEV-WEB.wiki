@@ -58,29 +58,22 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 - Expérience utilisateur améliorée avec une solution tout-en-un.
 
 ## 2.5. Contraintes 
-- **Technologies** : Application mobile (Flutter ou React Native), backend sécurisé.
-- **Performance** : Traitement des paiements en moins de 2 secondes.
+- **Technologies** : Application mobile (React Native), backend sécurisé.
+- **Performance** : Traitement des paiements en un temps très court.
 - **Budget** : Limitation sur le coût d'hébergement et de maintenance.
 - **Langues** : Version française en priorité, puis anglaise.
-- **Sécurité** : Respect des normes de sécurité des paiements (PCI-DSS).
+- **Sécurité** : Respect des normes de sécurité des paiements .
 
 ## 2.6. Alternatives existantes 
-| Application  | Fonctionnalités       | Points faibles                           |
+| Application | Fonctionnalités      | Points faibles                          |
 |-------------|----------------------|-----------------------------------------|
-| Cashless XYZ | Paiement via NFC     | Matériel supplémentaire requis         |
-| Festipay    | Wallet digital       | Interface complexe                      |
-| PayPal      | QR Code & paiements  | Pas d'intégration directe aux événements |
+|             |                      |                                         |
+|             |                      |                                         |
 
 Notre solution se distingue par son intégration directe avec la billetterie et la gestion d'événements.
 
 ## 2.7. Objectifs long terme de ce projet 
-- Ajout de fonctionnalités de networking et engagement (chat, matchmaking entre festivaliers).
-- Expansion à d'autres types d'événements (sportifs, professionnels, etc.).
-- Amélioration continue avec l'analyse des comportements utilisateur.
-- Maintenance et mises à jour régulières.
+
 
 ## 2.8. Présentation des principes de conception UI et du Design 
-- Interface centrée sur l’expérience utilisateur avec navigation intuitive.
-- Design moderne et coloré pour refléter l'ambiance des événements.
-- Palette de couleurs inspirée des tendances du secteur événementiel.
-- Maquettes interactives réalisées avec Figma pour prévisualiser l'expérience utilisateur.
+
