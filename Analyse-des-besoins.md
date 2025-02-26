@@ -1,8 +1,16 @@
 # Résumé coaching 2a
 
 ```diff
-+ Commentaire positif
-- Commentaire négatif
++ Dans le wiki, le contexte du projet est présenté : présentation du client, son domaine d'activité, son métier,…
++ Dans le wiki, le besoin du client est bien décrit
++ L'objectif / la valeur ajoutée du projet pour le client est correctement identifiée dans le wiki. L'intérêt de ce projet est mis en avant.
++ Il est expliqué également comment il se débrouille actuellement.
++ Les alternatives existantes sont présentées  et comparées. 
++ Les contraintes sont listées dans le wiki
+
++ Des contacts réguliers ont été pris avec le client.
++ Les contacts avec le client et les décisions discutées sont décrits dans le wiki.
++ Le client a testé le site et donné son feedback, qui a été pris en compte.
 ```
 # 1. Description du Client
 
