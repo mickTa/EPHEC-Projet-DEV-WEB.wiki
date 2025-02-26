@@ -9,32 +9,67 @@
 
 # 1. Liste des utilisateurs
 
-_[La descriptions des différents types d'utilisateurs de l'application, par exemple :
-]_
-* Administrateur : [Explication du métier]
+- **Administrateur** : Gère l'ensemble de l'application, configure les événements, supervise les paiements et accède aux statistiques globales.
+- **Organisateur** : Crée et administre les événements, consulte les transactions, gère les stands de vente et peut modifier les détails des événements.
+- **Commerçant/Vendeur** : Scanne les QR Codes des clients pour les paiements, consulte les transactions de son stand et gère son stock de produits.
+- **Participant** : Achète son billet, recharge son portefeuille numérique, paie les consommations et achats via QR Code et consulte ses dépenses en temps réel.
 
-* Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+# EPICs et User Stories
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+## Gestion des comptes
+Permet aux utilisateurs de créer un compte, se connecter et gérer leur profil.
 
-# 2. EPICs
+| Fonctionnalité | Découpage | Date ajout | Code US | Importance | En tant que | Il faut | Afin de | Description |
+|--------------|----------|------------|---------|------------|-------------|---------|---------|-------------|
+| Création de compte utilisateur | | 11-févr | US01 | Haute | Utilisateur | Créer un compte avec email/mot de passe | Accéder aux fonctionnalités de l'application | Implémenter l’interface d’inscription |
+| Connexion / Déconnexion | Il faut d'abord pouvoir créer son compte | 11-févr | US02 | Haute | Utilisateur | Pouvoir me connecter avec mon compte | Accéder à mon compte | Développer l’interface de connexion et la gestion des sessions |
+| Modification mot de passe | Il faut d'abord pouvoir se connecter à son compte | 11-févr | US03 | Moyenne | Utilisateur | Pouvoir modifier mes informations personnelles | Mettre à jour mes informations | Ajouter une page pour modification de mot de passe |
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+---
 
-# 3. User Stories
+## Gestion des événements
+Permet aux organisateurs de créer et gérer des événements, et aux utilisateurs de s’y inscrire.
 
-_Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
-_Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+| Fonctionnalité | Découpage | Date ajout | Code US | Importance | En tant que | Il faut | Afin de | Description |
+|--------------|----------|------------|---------|------------|-------------|---------|---------|-------------|
+| Création d’un événement | | 11-févr | US04 | Haute | Organisateur | Pouvoir créer un événement | Permettre aux utilisateurs de s’inscrire | Mettre en place un formulaire de création d'événement |
+| Gestion des événements (modification) | Il faut d'abord procéder à l'inscription de l'événement | 11-févr | US05 | Moyenne | Organisateur | Pouvoir modifier un événement | Mettre à jour les informations d’un événement | Ajouter une interface de gestion pour l'organisateur |
+| Inscription des utilisateurs à un événement | Il faut d'abord que l'événement soit créé | 11-févr | US06 | Haute | Utilisateur | Pouvoir m’inscrire à un événement | Utiliser mon porte-monnaie à cet événement | Lier le porte-monnaie à cet événement |
 
-Pour rappel, une US analysée comporte :
-- un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
-- un **code unique**, il faut pouvoir les **TRIER PAR ORDRE DE PRIORITE** toutes les US du projet, chacune avec un code, numéro ou nom unique, permettant d'ordonner.
-- la **valeur** pour le client
-- une **description textuelle** claire et complète, accompagnée de maquettes, définissant précisément la US, notamment son début et sa fin.
-- les US sont **bien découpées**. Une US devrait porter sur un ajout fonctionnel utile au client. Idéalement une US devrait pouvoir être implémentée en une journée.
-- la **référence** aux autres US liées, à faire avant ou après, est indiquée pour bien comprendre le contexte
-- les **critères d'acceptation** clairs et complets, sous forme de scénario (voire de checklist), permettant de définir précisément si une US est bien implémentée, complètement (attention aux cas d'erreurs également)
+---
 
-Fournir également avant d'implémenter : 
-- une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, 
-- la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
+## Gestion du porte-monnaie
+Permet aux utilisateurs de gérer leurs fonds et payer via QR Code.
+
+| Fonctionnalité | Découpage | Date ajout | Code US | Importance | En tant que | Il faut | Afin de | Description |
+|--------------|----------|------------|---------|------------|-------------|---------|---------|-------------|
+| Rechargement du porte-monnaie | | 11-févr | US07 | Haute | Utilisateur | Ajouter de l’argent à mon porte-monnaie virtuel | Payer mes consommations à l’événement | Intégrer un moyen de paiement sécurisé (PayPal ou autre) |
+| Génération du QR Code de paiement | Il faut d'abord recharger son porte-monnaie | 11-févr | US08 | Haute | Utilisateur | Avoir un QR Code unique | Payer mes consommations sur un événement | Générer un QR Code pour chaque utilisateur |
+| Débit du solde via scan QR Code | Il faut d'abord que le QR Code soit généré | 11-févr | US09 | Haute | Organisateur | Pouvoir scanner un QR Code | Débiter le porte-monnaie du montant consommé | Développer un système de scan pour le staff d'un événement |
+| Remboursement du solde restant | Il faut d'abord que le porte-monnaie soit débité après l’événement | 11-févr | US10 | Moyenne | Utilisateur | Pouvoir récupérer mon argent restant | Ne pas perdre mon solde après un événement | Mettre en place une demande de remboursement |
+
+---
+
+## Création d'interface pour le staff
+Permet aux commerçants de gérer leurs ventes et paiements via QR Code.
+
+| Fonctionnalité | Découpage | Date ajout | Code US | Importance | En tant que | Il faut | Afin de | Description |
+|--------------|----------|------------|---------|------------|-------------|---------|---------|-------------|
+| Scanner des QR Codes pour les ventes | | 20-févr | | Haute | Organisateur/Staff | Scanner les QR Codes des utilisateurs | Faciliter les paiements | Staff avec une interface dédiée pour scanner les QR Codes |
+| Historique de paiement | | 20-févr | | Moyenne | Organisateur | Accéder à l'historique de tous les paiements dans l'espace ventes | Avoir le solde total d'une boutique | Permettre aux vendeurs de vérifier leur recette totale sur l’application |
+| Statistiques sur les ventes | | 20-févr | | Basse | Organisateur | Avoir un onglet statistiques | Voir les produits les plus vendus | Intégrer un graphique statistique des ventes |
+| Interface pour gestion de tickets support | | 20-févr | | Basse | Organisateur/Staff | Avoir une page assistance | Répondre aux tickets des utilisateurs | Pouvoir répondre aux questions en lien avec l'événement |
+
+---
+
+## Création d'une interface Support et Assistance
+Permet aux utilisateurs et organisateurs d'obtenir de l'aide en cas de problème technique ou de paiement.
+
+| Fonctionnalité | Découpage | Date ajout | Code US | Importance | En tant que | Il faut | Afin de | Description |
+|--------------|----------|------------|---------|------------|-------------|---------|---------|-------------|
+| Contacter le support en cas de problème de paiement ou connexion | Implémentation d’un formulaire de contact et chat en direct | 20-févr | | Moyenne | Utilisateur | Contacter un support | Résoudre des problèmes de paiements ou de connexion | Permettre aux utilisateurs de contacter le support via un formulaire ou un chat en direct en cas de problème |
+| Notifications urgentes aux participants en cas de problème technique ou de sécurité | Création d’un système de push notifications d’urgence | 20-févr | | Basse | Organisateur | Envoyer des notifications urgentes aux participants | Résoudre des problèmes techniques ou de sécurité | Offrir aux organisateurs la possibilité d'envoyer des notifications urgentes aux participants |
+
+---
+
+Ce document détaille les différentes fonctionnalités et user stories pour le projet de gestion d'événements avec paiement via QR Code. 🚀
