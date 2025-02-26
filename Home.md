@@ -12,7 +12,7 @@
 
 ## Description du projet
 
-Création d'une app mobile pour gérer des événements(festivals, spectacles etc) avec un portefeuille en ligne sous forme de QRCode pour payer les consos/mersh d'un event une fois sur place
+L'objectif de ce projet est de développer une application mobile permettant de faciliter la gestion des événements et les transactions financières sur place via un portefeuille en ligne basé sur un QR Code unique pour payer les consos/mersh d'un événement une fois sur place
 
 ## Technologies choisies
 
