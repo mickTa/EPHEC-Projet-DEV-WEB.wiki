@@ -71,5 +71,3 @@ Permet aux utilisateurs et organisateurs d'obtenir de l'aide en cas de problème
 | Notifications urgentes aux participants en cas de problème technique ou de sécurité | Création d’un système de push notifications d’urgence | 20-févr | | Basse | Organisateur | Envoyer des notifications urgentes aux participants | Résoudre des problèmes techniques ou de sécurité | Offrir aux organisateurs la possibilité d'envoyer des notifications urgentes aux participants |
 
 ---
-
-Ce document détaille les différentes fonctionnalités et user stories pour le projet de gestion d'événements avec paiement via QR Code. 🚀
