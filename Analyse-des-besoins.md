@@ -16,20 +16,7 @@
 
 ## 1.1 Présentation du client 
 
-
-## 1.2 Contacts avec le client
-
-### 1.2.1 Organisation des interactions avec le client
--   
-- 
-- 
-
-### 1.2.2 Compte-rendu de tous les contacts avec le client
-
-| Date       | Éléments discutés                             | Feedback du client                      |
-|------------|---------------------------------------------|-----------------------------------------|
-|            |                                             |                                         |
-|            |                                             |                                         |
+Le client est une entreprise organisatrice d'événements culturels et festifs, tels que des festivals, des concerts et des spectacles. Elle cherche à moderniser l'expérience des participants en simplifiant les paiements sur place et en améliorant la gestion des événements. 
 
 ---
 
@@ -65,13 +52,17 @@ Actuellement, la gestion se fait via des tickets papier et des paiements en esp�
 ## 2.6. Alternatives existantes 
 | Application | Fonctionnalités      | Points faibles                          |
 |-------------|----------------------|-----------------------------------------|
-|             |                      |                                         |
-|             |                      |                                         |
+| PayPal      | QR Code & paiements  | Pas d'intégration directe aux événements|
 
 Notre solution se distingue par son intégration directe avec la billetterie et la gestion d'événements.
 
 ## 2.7. Objectifs long terme de ce projet 
-
+- Expansion à d'autres types d'événements (sportifs, professionnels, etc.).
+- Maintenance et mises à jour régulières.
 
 ## 2.8. Présentation des principes de conception UI et du Design 
+- Interface centrée sur l’expérience utilisateur avec navigation intuitive.
+- Design moderne et coloré pour refléter l'ambiance des événements.
+- Palette de couleurs inspirée des tendances du secteur événementiel.
+- Maquettes interactives réalisées avec Figma pour prévisualiser l'expérience utilisateur.
 
