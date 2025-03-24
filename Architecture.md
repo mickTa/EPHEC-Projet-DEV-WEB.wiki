@@ -70,7 +70,19 @@
 
 ## 3.1 Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+📦client (partie frontend)
+ ┣ 📂app
+ ┃ ┣ 📂screens
+ ┃ ┃ ┣ 📜LoginScreen.tsx
+ ┃ ┃ ┣ 📜profile.tsx
+ ┃ ┃ ┗ 📜RegisterScreen.tsx
+ ┃ ┣ 📜index.tsx
+ ┃ ┗ 📜_layout.tsx
+ ┣ 📂assets
+ ┃ ┣ 📂fonts
+ ┃ ┗ 📂images
+ ┣ 📂hooks
+ ┃ ┗ 📜useAuth.ts
 
 ## 3.2 Apparence
 
