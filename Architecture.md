@@ -70,6 +70,7 @@
 
 ## 3.1 Organisation du code
 
+```
 📦client (partie frontend)
  ┣ 📂app
  ┃ ┣ 📂screens
@@ -83,6 +84,7 @@
  ┃ ┗ 📂images
  ┣ 📂hooks
  ┃ ┗ 📜useAuth.ts
+```
 
 ## 3.2 Apparence
 
