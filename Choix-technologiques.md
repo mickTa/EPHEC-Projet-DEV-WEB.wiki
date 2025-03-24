@@ -27,8 +27,8 @@ Nous avons opté pour **PostgreSQL** comme base de données principale.
 
 ### 2.2 Justification du choix
 
-- **Fiabilité et cohérence** : PostgreSQL est un SGBD relationnel respectant les normes ACID, garantissant une bonne gestion des transactions financières (porte-monnaie virtuel, paiements, remboursements).
-- **Performances élevées** : Optimisé pour la gestion de fortes charges de lecture et d’écriture.
+- **Fiabilité et cohérence** : PostgreSQL est un SGBD relationnel respectant les normes ACID, et offre plus de fonctionnalités que MySQL.
+- **Performances** : Optimisé pour la gestion de fortes charges de lecture et d’écriture.
 
 ---
 
@@ -40,7 +40,7 @@ Nous avons choisi **React Native** pour le développement de l’application mob
 
 ### 3.2 Justification du choix
 
-- **Développement multiplateforme** : Permet de cibler iOS et Android avec un seul code base, réduisant ainsi les coûts et le temps de développement.
+- **Développement multiplateforme** : Permet de cibler iOS et Android avec un seul code base, réduisant le temps de développement.
 
 ---
 
