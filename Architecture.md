@@ -12,7 +12,40 @@
 
 ## 1.1 Organisation du code
 
-[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+📦client (partie frontend)
+ ┣ 📂app
+ ┃ ┣ 📂screens
+ ┃ ┃ ┣ 📜LoginScreen.tsx
+ ┃ ┃ ┣ 📜profile.tsx
+ ┃ ┃ ┗ 📜RegisterScreen.tsx
+ ┃ ┣ 📜index.tsx
+ ┃ ┗ 📜_layout.tsx
+ ┣ 📂assets
+ ┃ ┣ 📂fonts
+ ┃ ┗ 📂images
+ ┣ 📂hooks
+ ┃ ┗ 📜useAuth.ts
+ |
+📦Dumps
+ ┗ bdd_users_postgresql.sql
+ |
+📦server (partie backend)
+ ┣ 📂controllers
+ ┃ ┣ 📜security.js
+ ┃ ┗ 📜users.js
+ ┣ 📂middlewares
+ ┃ ┗ 📜checkAuth.js
+ ┣ 📂models
+ ┃ ┣ 📜db.js
+ ┃ ┗ 📜user.js
+ ┣ 📂routes
+ ┃ ┣ 📜security.js
+ ┃ ┗ 📜users.js
+ ┣ 📜.env
+ ┣ 📜package-lock.json
+ ┣ 📜package.json
+ ┣ 📜request.http
+ ┗ 📜server.js
 
 ## 1.2 Diagramme de classes UML
 
