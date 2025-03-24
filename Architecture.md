@@ -90,3 +90,9 @@
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 
+### Prototype
+
+| Accueil | Inscription | Connexion | Profil |
+|---------|------------|-----------|--------|
+<img src="https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/img/index.jpg" height="450"> | <img src="https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/img/register.jpg" height="450"> | <img src="https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/img/login.jpg" height="450"> | <img src="https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/img/profil.jpg" height="450">
+
