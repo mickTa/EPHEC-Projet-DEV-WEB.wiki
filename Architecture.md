@@ -12,6 +12,7 @@
 
 ## 1.1 Organisation du code
 
+```
 📦client (partie frontend)
  ┣ 📂app
  ┃ ┣ 📂screens
@@ -46,6 +47,7 @@
  ┣ 📜package.json
  ┣ 📜request.http
  ┗ 📜server.js
+```
 
 ## 1.2 Diagramme de classes UML
 
