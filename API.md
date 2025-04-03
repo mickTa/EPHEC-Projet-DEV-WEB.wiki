@@ -151,8 +151,6 @@ L'API a été conçue selon les principes RESTful, garantissant une séparation 
 
 Nous utilisons plusieurs outils pour le développement et le test de l’API :
 
-- **Postman** : Pour tester les requêtes HTTP
-- **Insomnia** : Alternative légère à Postman
 - **http-client (VS Code)** : Utilisation de fichiers `.http` pour tester directement depuis l'éditeur
 - **Curl** : Test rapide des endpoints en ligne de commande
 
