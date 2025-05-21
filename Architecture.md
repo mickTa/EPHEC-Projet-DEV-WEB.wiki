@@ -55,19 +55,20 @@ Relations entre les classes (associations) :
 ![diagramme-relationnel](https://github.com/user-attachments/assets/24655a9d-6ea4-45f8-ba96-e84339694198)
 
 #### Les Entités :
-users
+
+#### users
 
 Contient les informations personnelles, d’authentification et le rôle (USER, ORGANIZER, ADMIN)
 
-events
+#### events
 
 Un événement est créé par un organizerId qui pointe vers users.id
 
-wallets
+#### wallets
 
 Relié à un utilisateur (userId), un organisateur (organizerId), et éventuellement un événement (eventId)
 
-event_registrations
+#### event_registrations
 
 Table de liaison entre users, events et wallets
 
@@ -87,11 +88,11 @@ Raisons des choix
 
 ![diagramme-EA](https://github.com/user-attachments/assets/d8b145a1-abc0-4853-b0e8-1cd418be24c0)
 
-1. Users
+#### Users
 
 Contient les informations des utilisateurs (participants, organisateurs, admins) :
 
-2. Events
+#### Events
 
 Représente un événement organisé par un utilisateur (ORGANIZER) 
 
@@ -99,7 +100,7 @@ Un utilisateur peut organiser plusieurs événements :
 
 `Users(1,1) ⟶ (0,N) Events`
 
-3. Wallets
+#### Wallets
 
 Chaque utilisateur peut posséder un ou plusieurs portefeuilles numériques. Ces wallets peuvent être liés :
 
@@ -110,7 +111,7 @@ Chaque utilisateur peut posséder un ou plusieurs portefeuilles numériques. Ces
 Relation :
 Users(0,N) ⟶ Possède ⟶ (1,1) Wallets
 
-4. Event_registrations
+#### Event_registrations
 
 C’est la table pivot (ou associative) entre Users, Events et Wallets. Elle enregistre l'inscription d’un utilisateur à un événement et précise avec quel wallet cette inscription a été effectuée.
 
@@ -161,57 +162,55 @@ Ce modèle de base de données permet de :
 
 - Étendre facilement à d’autres fonctionnalités comme transactions ou QR codes
 
-[Texte expliquant les diagrammes et justifiant les choix de conception]
-
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
 
 ![architecture-projet](https://github.com/user-attachments/assets/6f73172e-1c98-4238-8798-a79dbbadb2b5)
 
-1. Frontend (client mobile)
+#### Frontend (client mobile)
 
 L’interface utilisateur est développée avec React Native via Expo. Elle permet :
 
-La navigation entre écrans (expo-router)
+- La navigation entre écrans (expo-router)
 
-L’inscription, la connexion, la consultation d’événements
+- L’inscription, la connexion, la consultation d’événements
 
-Le scan de QR codes pour déclencher des actions (paiement, vérification)
+- Le scan de QR codes pour déclencher des actions (paiement, vérification)
 
-L’appel aux APIs REST du backend
+- L’appel aux APIs REST du backend
 
-Il communique exclusivement avec le backend via HTTP/HTTPS (avec cors).
+- Il communique exclusivement avec le backend via HTTP/HTTPS (avec cors).
 
-2. Backend (API REST)
+#### Backend (API REST)
 
 Le backend est développé avec Node.js et Express, et sert de coeur logique de l’application. Il gère :
 
-L’authentification JWT
+- L’authentification JWT
 
-Les rôles (USER, ORGANIZER, ADMIN)
+- Les rôles (USER, ORGANIZER, ADMIN)
 
-La gestion des événements
+- La gestion des événements
 
-Les inscriptions et portefeuilles numériques
+- Les inscriptions et portefeuilles numériques
 
-La validation des QR codes scannés
+- La validation des QR codes scannés
 
-Il joue le rôle de point d’orchestration entre frontend, base de données, et autres services.
+- Il joue le rôle de point d’orchestration entre frontend, base de données, et autres services.
 
-3. Base de données (PostgreSQL)
+#### Base de données (PostgreSQL)
 
 La base de données relationnelle stocke toutes les entités :
 
-Utilisateurs (users)
+- Utilisateurs (users)
 
-Événements (events)
+- Événements (events)
 
-Portefeuilles (wallets)
+- Portefeuilles (wallets)
 
-Inscriptions (event_registrations)
+- Inscriptions (event_registrations)
 
-Elle est interrogée uniquement par le backend via Sequelize (ORM).
+- Elle est interrogée uniquement par le backend via Sequelize (ORM).
 
-4. Services externes / spécialisés
+#### Services externes / spécialisés
 
 Certains modules sont traités comme services séparés, car ils encapsulent une logique spécialisée :
 
@@ -223,17 +222,17 @@ Générateur de QR Codes (middlewares/qrCodeGenerator.js)
 
 - Vérifie les expirations et signatures (HMAC)
 
-Isolé du backend métier pour une meilleure modularité
+- Isolé du backend métier pour une meilleure modularité
 
-Cloudinary (upload d’images)
+- Cloudinary (upload d’images)
 
-Gère l’hébergement des images (photo de profil, image d’événement)
+- Gère l’hébergement des images (photo de profil, image d’événement)
 
-Appelé par le backend via une API Cloudinary
+- Appelé par le backend via une API Cloudinary
 
-Retourne une URL publique à stocker dans la DB
+- Retourne une URL publique à stocker dans la DB
 
-Externe par nature, Cloudinary est utilisé comme CDN spécialisé.
+- Externe par nature, Cloudinary est utilisé comme CDN spécialisé.
 
 #### Flux de données résumé
 
