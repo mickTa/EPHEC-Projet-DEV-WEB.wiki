@@ -57,9 +57,7 @@ Cependant, ce serveur ne représente pas une situation idéale car en effet les 
 
 ## 3. Technique de déploiement
 
-[Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
-
-## Déploiement de notre API REST
+### 3.1 Déploiement de notre API REST
 
 Pour le déploiement de notre API REST, nous avons choisi de nous connecter à notre VPS via une clé SSH. Cela nous permet, sur les VPS, de cloner, puller le dépôt, etc.
 
