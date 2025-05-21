@@ -13,40 +13,15 @@
 ## 1.1 Organisation du code
 
 ```
-📦client (partie frontend)
- ┣ 📂app
- ┃ ┣ 📂screens
- ┃ ┃ ┣ 📜LoginScreen.tsx
- ┃ ┃ ┣ 📜profile.tsx
- ┃ ┃ ┗ 📜RegisterScreen.tsx
- ┃ ┣ 📜index.tsx
- ┃ ┗ 📜_layout.tsx
- ┣ 📂assets
- ┃ ┣ 📂fonts
- ┃ ┗ 📂images
- ┣ 📂hooks
- ┃ ┗ 📜useAuth.ts
- |
-📦Dumps
- ┗ bdd_users_postgresql.sql
- |
-📦server (partie backend)
- ┣ 📂controllers
- ┃ ┣ 📜security.js
- ┃ ┗ 📜users.js
- ┣ 📂middlewares
- ┃ ┗ 📜checkAuth.js
- ┣ 📂models
- ┃ ┣ 📜db.js
- ┃ ┗ 📜user.js
- ┣ 📂routes
- ┃ ┣ 📜security.js
- ┃ ┗ 📜users.js
- ┣ 📜.env
- ┣ 📜package-lock.json
- ┣ 📜package.json
- ┣ 📜request.http
- ┗ 📜server.js
+mickta-ephec-projet-dev-web/
+server/
+ ┣ controllers/ -------------|
+ ┣ docs/                     |
+ ┣ middlewares/              |-----------> Modèle MVC
+ ┣ models/                   | 
+ ┣ routes/ ------------------|          
+ ┗ server.js ----> Fichier principal qui récupère les routes du backend et les utilise dans le serveur
+
 ```
 
 ## 1.2 Diagramme de classes UML
@@ -71,19 +46,16 @@
 ## 3.1 Organisation du code
 
 ```
-📦client (partie frontend)
- ┣ 📂app
- ┃ ┣ 📂screens
- ┃ ┃ ┣ 📜LoginScreen.tsx
- ┃ ┃ ┣ 📜profile.tsx
- ┃ ┃ ┗ 📜RegisterScreen.tsx
- ┃ ┣ 📜index.tsx
- ┃ ┗ 📜_layout.tsx
- ┣ 📂assets
- ┃ ┣ 📂fonts
- ┃ ┗ 📂images
- ┣ 📂hooks
- ┃ ┗ 📜useAuth.ts
+mickta-ephec-projet-dev-web/
+client/
+ ┣ app/
+ ┣  ┣ components/
+ ┣  ┣ img/
+ ┣  ┣ screens/
+ ┣  ┣ _layout.tsx
+ ┣  ┗ index.tsx
+ ┣ assets/              
+ ┗ hooks/             
 ```
 
 ## 3.2 Apparence
