@@ -19,9 +19,9 @@ L'objectif de ce projet est de développer une application mobile permettant de 
 - Backend : Node.js, PostgreSQL
 - Frontend : React native
 
-## Site du projet
+## Installer l'application
 
-[Accès au site du projet](https://url_to_fill)
+[APK](https://drive.google.com/file/d/1Kt-fjxaiTZTJAcOibflHHKEcWHp3XQ_g/view)
 
 ## Liens vers les outils
 
