@@ -27,7 +27,58 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - une découpe en **tâches techniques** avec les infos nécessaires à l'implémentation, notamment les dépendances techniques de la US : prérequis, endpoints API, tables de la DB, librairies utilisées, ...
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
-# 1. Liste des US personnelles par étudiant avec les liens pour y accéder
+# 1. US Perso TALIDEC Mickaël
+
+>En tant qu'utilisateur, je souhaite pouvoir m'inscrire à un événement afin d'obtenir un porte-monnaie virtuel lié à cet événement.
+
+## 1.1 Valeur pour le client :
+
+Offrir une expérience fluide d’inscription à un événement, avec création automatique d’un wallet personnel permettant d’accéder aux services liés à l'événement . Cela permettra par la suite de relié cette US à d'autres US comme avoir une page qui liste tous les événements sur lesquels on est enregistré.
+
+## 1.2 Description
+
+L'utilisateur depuis la page Home Screen peut cliquer sur un Event, cela lui permet d'avoir accès à tous les détail de l'événement sur lequel il a cliqué Date, Heure, Adresse, Video youtube de présention et surtout un bouton d'inscription.
+
+En appuyant sur ce bouton : 
+- une inscription est enregistrée côté serveur (API Node JS)
+- un porte-monnaie virtuel est créé s’il n’existe pas encore pour cet utilisateur par rapport à l'événement auquel il s'est inscrit
+- la page indique le succès de l’opération et met à jour le bouton (qui devient "Se désinscrire")
+
+##  1.3 Références aux US liées
+
+Cette US est lié à plusieurs US comme : 
+- Création d'une HomePage [#41](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/41)
+- Création d’un événement [#6](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/6)
+- Implémenter la gestion des sessions (cookies / tokens) [#26](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/26)
+- Génération du QR code de paiement [#16](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/16)
+
+## 1.4 Critères d'acceptations : 
+
+```
+Étant donné que je suis connecté et que je consulte un événement auquel je ne suis pas encore inscrit
+quand je clique sur "S'inscrire"
+alors je suis inscrit à l’événement
+et un wallet est créé
+et le bouton devient "Se désinscrire"
+
+Étant donné que je suis connecté et inscris
+je ne sois pas pouvoir m'inscrire une deuxième fois
+et un seul et unique wallet est lié à un événement
+```
+
+## 1.5 Découpage de l'US en sous tâche
+
+Ce projet touche à la fois au front end comme au back end il a donc fallu le découper en sous tâche et en tâche technique voici la découpe qui a été faite : 
+
+- création du model backend et de la route inscription à un event [#6](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/67)
+- Creation table events_registrations [#64](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/64)
+- Créer un portefeuille à l'utilisateur dès l'inscription à un événement [#74](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/74)
+- Faire le front End pour l'inscription [#68](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/68)
+- Modification de la base de donnée pour pouvoir ajouter un URL [#63](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/63)
+
+
+
+
 
 
 
