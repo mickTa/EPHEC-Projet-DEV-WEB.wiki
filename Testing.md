@@ -40,8 +40,67 @@ INDIVIDUEL
 
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
-[Idem]
+Pour les test d'intégrations nous avons fait un fichier de test en node appellé [fileTester.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/fileTester/fileTester.js) 
+Ici nous venons testés plusieurs fonctionnalités qui sont liés à la Gestion des utilisateurs mais aussi à la gestion des événements le but est de vérifier le bon fonctionnement des models du middleware d'authentification.
 
+Voici la liste des tests qui sont effectués par ce fichier : 
+
+## ✅ Liste des tests API exécutés
+
+- **1. Inscription utilisateur**
+  - Méthode : POST
+  - Endpoint : `/api/users`
+  - Payload : `fullName`, `email`, `password`
+
+- **2. Inscription organizer**
+  - Méthode : POST
+  - Endpoint : `/api/users`
+  - Payload : `fullName`, `email`, `password`, `role: ORGANIZER`
+
+- **3. Connexion organizer**
+  - Méthode : POST
+  - Endpoint : `/api/auth/login`
+  - Payload : `email`, `password`
+
+- **4. Connexion user2**
+  - Méthode : POST
+  - Endpoint : `/api/auth/login`
+  - Payload : `email`, `password`
+
+- **5. Connexion utilisateur (user2 répété ?)**
+  - Méthode : POST
+  - Endpoint : `/api/auth/login`
+  - Payload : `email`, `password`
+
+- **6. Récupération des infos de l'utilisateur connecté**
+  - Méthode : GET
+  - Endpoint : `/api/users/me`
+  - Header : `Authorization: Bearer <token>`
+
+- **7. Changement de mot de passe**
+  - Méthode : POST
+  - Endpoint : `/api/users/changePassword`
+  - Payload : `oldPassword`, `newPassword`
+  - Header : `Authorization: Bearer <token>`
+
+- **8. Création d'événement**
+  - Méthode : POST
+  - Endpoint : `/api/events`
+  - Payload : `name`, `organizer`, `organizerId`, `startDate`, `endDate`, `adress`, `description`
+  - Header : `Authorization: Bearer <token>`
+
+- **9. Récupération de la liste des événements**
+  - Méthode : GET
+  - Endpoint : `/api/events`
+  - Header : `Authorization: Bearer <token>`
+
+Pour lancer ces test il faut dans un premier temps en local lancer le server node js avec la commande ````node ./server.js``` et ensuite aller dans le dossier file tester et taper ```node ./fileTester.js```
+
+Cela va lancer les tests et si tout se passe bien cela devrait renvoyer dans la console Success avec le nom du test ainsi que le contenu de la requête HTTP. Voici un exemple de ce que ça doit retourner pour la création d'un utilisateur : 
+
+![image](https://github.com/user-attachments/assets/d10882d3-83f2-4017-9668-ba8dcfa053b7)
+
+Un autre fichier a été utilisé également pour faire des tests un par un c'est le fichier ```request.http``` contenu dans le dossier ```server```. Une variable a été rajouté à ce fichier pour pouvoir tester les requêtes sur ```http://localhost:3000/api````ou bien sur ```https://api.l2-4.ephec-ti.be/api```
 
 ## 2.3 Tests end-to-end : Bilan 
 
