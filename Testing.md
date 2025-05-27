@@ -100,7 +100,7 @@ Cela va lancer les tests et si tout se passe bien cela devrait renvoyer dans la 
 
 ![image](https://github.com/user-attachments/assets/d10882d3-83f2-4017-9668-ba8dcfa053b7)
 
-Un autre fichier a été utilisé également pour faire des tests un par un c'est le fichier ```request.http``` contenu dans le dossier ```server```. Une variable a été rajouté à ce fichier pour pouvoir tester les requêtes sur ```http://localhost:3000/api````ou bien sur ```https://api.l2-4.ephec-ti.be/api```
+Un autre fichier a été utilisé également pour faire des tests un par un c'est le fichier ```request.http``` contenu dans le dossier ```server```. Une variable a été rajouté à ce fichier pour pouvoir tester les requêtes sur ```http://localhost:3000/api```ou bien sur ```https://api.l2-4.ephec-ti.be/api```
 
 ## 2.3 Tests end-to-end : Bilan 
 
