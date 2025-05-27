@@ -45,7 +45,7 @@ Ici nous venons testés plusieurs fonctionnalités qui sont liés à la Gestion 
 
 Voici la liste des tests qui sont effectués par ce fichier : 
 
-## ✅ Liste des tests API exécutés
+### ✅ Liste des tests API exécutés
 
 - **1. Inscription utilisateur**
   - Méthode : POST
