@@ -99,11 +99,51 @@ Génération d’un QR Code sécurisé : un QR code personnel, chiffré avec AES
 
 Utilisation du QR Code : ce QR code peut être scanné par un organisateur pour initier une transaction. Le serveur décrypte et vérifie l’intégrité des données.
 
+##  2.3 Références aux US liées
 
+- Création d’un événement [#6](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/6)
+- Créer un portefeuille à l'utilisateur dès l'inscription à un événement [#74](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/74)
+- Génération du QR code de paiement [#16](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/16)
+- S'inscrire à un événement [#65](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/65)
+- Scan du portefeuille utilisateur [#55](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/55)
 
+## 2.4 Critères d'acceptations : 
 
+```
+Étant donné que je suis connecté et que je suis inscrit à un événement
+quand j'accède à la page de gestion de mon portefeuille
+alors je dois pouvoir voir mon solde actuel
+et un bouton pour recharger mon portefeuille
 
+Étant donné que je suis connecté et que je souhaite effectuer un paiement
+quand je clique sur le bouton "Générer un QR Code"
+alors un QR Code sécurisé est généré
+et il contient mes informations cryptées
+et il expire automatiquement après 1 heure
 
+Étant donné que je suis connecté et que j’ai déjà généré un QR Code pour un événement
+quand un organisateur scanne ce QR Code
+alors le serveur doit pouvoir le décrypter
+et vérifier l’intégrité des données.
+
+Étant donné que je suis connecté et que j’ai un wallet lié à un événement
+je ne dois pas pouvoir générer plusieurs wallets pour le même événement
+et je dois pouvoir recharger uniquement ce wallet unique
+```
+
+## 2.5 Découpage de l'US en sous tâche
+
+Backend: 
+
+- Refonte et perfectionnement du système de paiement [#54](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/54)
+- Créer une fonction de décryptage qui renvoie les informations du portefeuille [#60](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/60)
+- Cryptage sécurisé du QRcode avec AES et HVAC pour l'intégrité des données [#59](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/59)
+- Création de tables paiment [#38](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/38)
+
+Frontend:
+
+- Génération du QR code de paiement [#16](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/16)
+- Rechargement du porte-monnaie [#15](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/15)
 
 
 
