@@ -4,7 +4,7 @@
 
 | Nom               | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ----------------- | -------------- | ---------------------- | -------------------------- |
-| Mickaël TALIDEC   | mickTa         | [Lien US]              | [Lien US]                  |
+| Mickaël TALIDEC   | mickTa         | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#1-us-perso-talidec-micka%C3%ABl)]              | [Lien US]                  |
 | Sydney TEXIER     | MrNobody005    | [Lien US]              | [Lien US]                  |
 | Charlie AUBOURG   | CharlieAubourg1| [Lien US]              | [Lien US]                  |
 | Bogomir STOYANOV  | bogogod        | [Lien US]              | [Lien US]                  |
