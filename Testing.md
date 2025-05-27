@@ -94,6 +94,16 @@ Voici la liste des tests qui sont effectués par ce fichier :
   - Endpoint : `/api/events`
   - Header : `Authorization: Bearer <token>`
 
+## Méthodologie de choix des inputs
+
+- **Emails dynamiques** : générés avec `randomBytes` pour éviter les doublons.
+- **Mots de passe forts** : avec majuscules, chiffres et caractères spéciaux (ex: `Abscdef12&*`).
+- **Valeurs réalistes** : noms, adresses, descriptions cohérentes.
+- **Réutilisation de données** : les `tokens` et `emails` sont stockés les réutiliser sur d'autres test où c'est nécéssaire.
+
+Nous avons fait le choix de prendre des valeurs qui pour la plupart sont fixes pour pouvoir de cette manière vérifier que les test fonctionnent toujours lorsque l'on fait des nouveaux commits
+
+
 Pour lancer ces test il faut dans un premier temps en local lancer le server node js avec la commande ````node ./server.js``` et ensuite aller dans le dossier file tester et taper ```node ./fileTester.js```
 
 Cela va lancer les tests et si tout se passe bien cela devrait renvoyer dans la console Success avec le nom du test ainsi que le contenu de la requête HTTP. Voici un exemple de ce que ça doit retourner pour la création d'un utilisateur : 
