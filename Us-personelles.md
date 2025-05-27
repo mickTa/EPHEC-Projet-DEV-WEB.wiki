@@ -84,6 +84,22 @@ Ce projet touche à la fois au front end comme au back end il a donc fallu le d�
 - Modification de la base de donnée pour pouvoir ajouter un URL [#63](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/63)
 
 
+# 2. US Perso STOYANOV Bogomir 
+>En tant qu’utilisateur, je souhaite pouvoir gérer mon porte-monnaie virtuel, générer un QR code sécurisé temporaire pour effectuer des paiements, et recharger mon porte-monnaie directement depuis l’application.
+
+## 2.1 Valeur pour le client :
+Offrir à l’utilisateur un contrôle total sur son porte-monnaie virtuel, en lui permettant de recharger son solde et de générer un QR code sécurisé, à usage limité dans le temps, pour effectuer des paiements en toute sécurité. Cela améliore l’autonomie de l’utilisateur, la fluidité des transactions, et renforce la sécurité des paiements durant l’événement.
+
+## 2.2 Description :
+Depuis son espace personnel ou une section dédiée à son portefeuille, l’utilisateur peut accéder à différentes fonctionnalités de gestion de son porte-monnaie :
+
+Rechargement : l’utilisateur peut ajouter de l’argent à son portefeuille via un moyen de paiement disponible dans l’application.
+
+Génération d’un QR Code sécurisé : un QR code personnel, chiffré avec AES et signé avec HVAC, est généré. Il contient les informations nécessaires au paiement (ID utilisateur, ID événement, timestamp…) et expire automatiquement après 1 heure pour garantir la sécurité.
+
+Utilisation du QR Code : ce QR code peut être scanné par un organisateur pour initier une transaction. Le serveur décrypte et vérifie l’intégrité des données.
+
+
 
 
 
