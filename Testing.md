@@ -38,6 +38,42 @@ INDIVIDUEL
 - si cela est relevant, l'étudiant qui a mis en place le système permettant d'effectuer les tests.
 ]
 
+
+Concernant les test unitaires effectués, nous avons utilisés JEST, nous l'avons choisi pour sa prise en main facile et pour le fait qu'il est possible de faire des tests dans une DB temporaire en effet nous avons modifiés notre fichier [db.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/models/db.js) de cette manière tous les tests effectués avec JEST sont fais dans une base de donnée SQLite donc totalement temporaire et ça n'affecte pas notre DB. Ainsi la base existe **uniquement** durant la durée durée du processus node
+
+Nous avons alors ajouté un script dans le package.json 
+
+```json
+"scripts" : {
+    "test": "cross-env NODE_ENV=test jest"
+}
+```
+
+De cette manière le simple fait de taper ```npm test suffit à lancer tous nos test JEST```
+
+Nous avons alors créé un fichier ```users.test.js``` afin de le controller ```users.js``` [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/controllers/users.test.js)
+
+Ces test nous permettent de tester les fonctions : 
+
+- changePassword                                                                                                                                                                                              
+      √ doit changer le mot de passe si tout est correct                                                                                                                                               
+      √ doit refuser si ancien mot de passe incorrect                                                                                                                                                   
+- post                                                                                                                                                                                                        
+      √ doit créer un nouvel utilisateur valide                                                                                                                                                         
+      √ doit refuser si rôle = ADMIN                                                                                                                                                                 
+- getMe                                                                                                                                                                                                       
+      √ retourne les infos utilisateur si authentifié                                                                                                                                                 
+      √ retourne une erreur si non authentifié
+
+
+Pour nos choix d'input nous avons décidé de prendre des input réalises avec des cas concrets par exemple comme mot de passe ```Old123!```, comme email ```test@example.com``` et pour les rôles des rôles attendus par le système comme ADMIN ou USER
+
+Nous avons couvert des scénarios positifs et des scénarios négatifs comme par exemple la modification de mot de passe ou bien des input qui provoquent des erreurs contrôlés comme l'ancien mot de passe incorrecte lors du changement de mot de passe, le rôle interdit ADMIN ou bien encore si un utilisateur n'est pas identifié avec : ```req.user = null``` 
+
+Voici une capture d'écran des tests qui sont effectués avec succès après la commande ```npm test```:
+
+![image](https://github.com/user-attachments/assets/e3e7006e-191b-471a-9302-0468cb867a9f)
+
 ## 2.2 Tests d'intégration et Tests d'API : Outils et Bilan 
 
 Pour les test d'intégrations nous avons fait un fichier de test en node appellé [fileTester.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/fileTester/fileTester.js) 
