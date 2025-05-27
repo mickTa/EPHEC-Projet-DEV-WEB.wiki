@@ -44,6 +44,12 @@ En appuyant sur ce bouton :
 - un porte-monnaie virtuel est créé s’il n’existe pas encore pour cet utilisateur par rapport à l'événement auquel il s'est inscrit
 - la page indique le succès de l’opération et met à jour le bouton (qui devient "Se désinscrire")
 
+Voici une maquette qui a été faite et qui a été la base de l'idée pour faire cet US 
+
+![Events (1)](https://github.com/user-attachments/assets/ecba9a5c-9ca4-44e2-9ac7-4028ea3256d2)
+
+
+
 ##  1.3 Références aux US liées
 
 Cette US est lié à plusieurs US comme : 
@@ -55,7 +61,8 @@ Cette US est lié à plusieurs US comme :
 ## 1.4 Critères d'acceptations : 
 
 ```
-Étant donné que je suis connecté et que je consulte un événement auquel je ne suis pas encore inscrit
+Étant donné que je suis connecté et que je souhaite consulter un événement auquel je ne suis pas encore inscrit
+je dois pouvoir cliquer sur n'importe quel évènement de la page d'accueil pour obtenir les informations liés
 quand je clique sur "S'inscrire"
 alors je suis inscrit à l’événement
 et un wallet est créé
