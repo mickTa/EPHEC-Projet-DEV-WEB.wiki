@@ -23,10 +23,72 @@ ASPECTS LEGAUX
 
 ## 1.1 Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
+# Sécurité de l’application : éléments essentiels à protéger
+
+Dans une application avec une API hébergée sur un VPS et une app mobile `.apk` réalisée avec React Native, il est crucial de sécuriser plusieurs éléments en tenant compte des principes de **confidentialité**, **intégrité** et **disponibilité**.
+
+---
+
+## 1. Le code (app React Native & API)
+
+- **Confidentialité**  
+  - Ne jamais inclure de secrets (clés API, tokens sensibles) dans le code client.  
+  - Protéger les endpoints API avec une authentification solide.
+
+- **Intégrité**  
+  - Assurer la validation des données côté serveur.
+
+- **Disponibilité**  
+  - Gérer les erreurs et protéger l’API contre les abus (limitation de requêtes, prévention DoS).
+
+---
+
+## 2. La base de données
+
+- **Confidentialité**  
+  - Protéger l’accès par des mécanismes d’authentification stricts.  
+  - Chiffrer les données sensibles (mots de passe, tokens).  
+  - Envisager le chiffrement des données au repos.
+
+- **Intégrité**  
+  - Valider toutes les entrées pour éviter les injections.  
+  - Restreindre les droits d’accès à la base.  
+  - Utiliser des transactions pour les opérations critiques.
+
+- **Disponibilité**  
+  - Mettre en place des sauvegardes régulières.  
+  - Prévoir une surveillance et une réplication éventuelle.
+
+---
+
+## 3. Le serveur (VPS)
+
+- **Confidentialité**  
+  - Configurer un pare-feu et limiter l’accès SSH.  
+  - Fermer les ports inutiles.  
+  - Utiliser SSL/TLS pour chiffrer les échanges.
+
+- **Intégrité**  
+  - Maintenir à jour le système et les dépendances.  
+  - Protéger et auditer les logs.  
+  - Utiliser un gestionnaire de processus fiable (ex : PM2).
+
+- **Disponibilité**  
+  - Mettre en place une protection contre les attaques DDoS.  
+  - Surveiller le serveur et configurer les redémarrages automatiques.  
+  - Utiliser des outils comme Fail2Ban pour la sécurité.
+
+---
+
+## Communication sécurisée entre app et API
+
+- Utiliser **HTTPS** pour toutes les communications.  
+- Authentifier les requêtes avec des tokens (JWT par exemple).  
+- Valider strictement toutes les données côté serveur.
+
+---
+
+
 
 ## 1.2 Risques
 
@@ -37,13 +99,84 @@ ASPECTS LEGAUX
 
 Classez ces menaces en fonction du risque.]
 
+
+# Analyse des menaces et risques pour la sécurité de l’application
+
+| Élément        | Menace                              | Probabilité   | Impact                        | Niveau de risque (Probabilité × Impact) |
+|----------------|-----------------------------------|---------------|------------------------------|-----------------------------------------|
+| **Code (app React Native & API)** | Exposition de secrets dans le code client | Moyenne       | Perte de confidentialité, compromission d’API | Élevé                                  |
+|                | Modification malveillante de l’APK | Faible        | Perte d’intégrité, actions non autorisées       | Moyen                                  |
+|                | Attaques par injection (ex: SQL)  | Moyenne       | Perte d’intégrité, corruption de données        | Élevé                                  |
+|                | Déni de service (DoS)              | Faible à Moyenne | Indisponibilité du service                        | Moyen à Élevé                          |
+| **Base de données** | Accès non autorisé aux données       | Moyenne       | Perte de confidentialité, vol de données         | Élevé                                  |
+|                | Injection SQL                     | Moyenne       | Corruption ou perte de données                      | Élevé                                  |
+|                | Perte de données (panne/suppression) | Faible        | Indisponibilité, perte de données                  | Moyen                                  |
+| **Serveur (VPS)** | Accès SSH non autorisé             | Faible        | Compromission totale du serveur                     | Très Élevé                            |
+|                | Attaque DDoS                      | Moyenne       | Indisponibilité du service                           | Élevé                                  |
+|                | Failles liées à des dépendances non mises à jour | Moyenne       | Exploitation, compromission de l’intégrité          | Élevé                                  |
+|                | Manque de chiffrement (HTTP non sécurisé) | Faible à Moyenne | Interception de données (MITM)                      | Moyen à Élevé                         |
+
+
 ## 1.3 Contre-mesures
 
-[Pour chaque menace identifiée plus haut, quelle(s) contre-mesure(s) pourrait-on mettre en place?  Indiquez si vous l'avez implémentée ou non, et si oui : comment?  Décrivez brièvement les configurations mises en place.]
+# Contre-mesures associées aux menaces identifiées
+
+| Menace                                | Contre-mesure(s) mise(s) en place / proposée(s)                               | Implémentation / Description                              |
+|--------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------|
+| Exposition de secrets dans le code client | Aucun token stocké dans le client, tout est géré côté API                     | Les clés et tokens sensibles ne sont jamais exposés dans l’APK, gestion via API sécurisée. |
+| Modification malveillante de l’APK    | **Proposé** : signer l’APK, vérifier l’intégrité, obfuscation du code         | Pas encore implémenté. À envisager pour éviter modifications malveillantes. |
+| Attaques par injection (ex: SQL)     | Base de données locale sur VPS, validation des entrées côté serveur           | Validation partielle, mais attention à renforcer la validation et les requêtes préparées. |
+| Accès non autorisé aux données        | Base de données locale, suppression des routes admin de création de code      | Pas de création de code admin via API, accès restreint à la BDD. |
+| Injection SQL                        | (Non précisé) - à améliorer                                                   |  |
+| Perte de données (panne/suppression) | Sauvegardes manuelles réalisées                                              | Proposé : mettre en place des sauvegardes régulières automatisées. |
+| Accès SSH non autorisé                | Connexion SSH uniquement par clé, mot de passe désactivé, port SSH modifié    | Sécurisation effective de l’accès SSH sur le VPS. |
+| Attaque DDoS                        | Rate limiting sur Nginx                                                     | Protection active contre les attaques DDoS courantes. |
+| Failles liées à des dépendances non mises à jour | Usage de technologies dépréciées, risque accru                             | Pas encore corrigé, nécessite mise à jour des dépendances et audit régulier. |
+| Manque de chiffrement (HTTP non sécurisé) | Certificat Let's Encrypt utilisé sur le sous-domaine de l’API                | Toutes les communications API sont chiffrées via HTTPS. |
+
 
 ## 1.4 Suivi de la sécurisation
 
-[Au quotidien, comment s'assurer que l'application n'est pas compromise?  Où trouver des informations (logs, monitoring, ...) Qui s'occuperait potentiellement de la surveillance et de la maintenance? Quel est votre interprétation des résultats et quelles mesures ont alors été mises en place ?]
+## Surveillance quotidienne de l'application
+
+### Logs et monitoring
+
+- Un middleware loggue chaque connexion à l’API dans **Firebase Cloud Firestore** (`api-logs`), avec timestamp, méthode, URL, IP et user-agent.
+- Un admin peut accéder à ces logs pour analyser les connexions et détecter des comportements suspects.
+- Aucune alerte automatique n’est encore configurée.
+
+### Protection avec Fail2ban
+
+- Fail2ban surveille le **port 3000** (Node.js) via un filtre personnalisé qui détecte plusieurs requêtes rejetées (403, 404, 405).
+- Les IPs dépassant 5 erreurs en 5 minutes sont bannies pendant 30 minutes.
+- Le fichier de logs `/var/log/nodejs/access.log` doit être alimenté par l’app ou un proxy (ex: Nginx) pour que Fail2ban fonctionne.
+
+### Responsables et mesures
+
+- La surveillance est manuelle via Firebase et les logs serveur.
+- Fail2ban bloque automatiquement les adresses IP malveillantes.
+- Pas encore de système d’alertes automatiques, à prévoir pour améliorer la réactivité.
+
+Voici la conf Fail2Ban du jail.local : 
+```bash
+[nodejs-api]
+enabled  = true
+port     = 3000
+filter   = nodejs-api
+logpath  = /var/log/nodejs/access.log
+maxretry = 5
+findtime = 5m
+bantime  = 30m
+
+```
+
+avec un filtre enregistré sur ```nodejs-api.conf``` : 
+```bash
+[Definition]
+failregex = ^<HOST> -.*"(GET|POST|PUT|DELETE).*HTTP/.*" 40[3-5]
+ignoreregex =
+
+```
 
 ## 1.5 Diagramme de flux de données
 
