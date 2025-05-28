@@ -158,13 +158,61 @@ Un autre fichier a été utilisé également pour faire des tests un par un c'es
 
 # 4. Tests individuels (a priori pour US personnelles)
 
-## 4.1 Etudiant 1
+## 4.1 TALIDEC Mickaël
 
 _[Bilan personnel de la réalisation des tests, ce que l'étudiant a testé.]_
 
 _[Lien vers le code de test produit par l'étudiant]_
 
 _[Nombre de tests réalisés, avec des Tableaux de valeurs input/output utilisés pour comprendre la philosophie des tests]_
+
+
+Pour mes test il y a deux controllers qui sont testés le premier ```events.js``` le deuxième ```registrations.js``` les tests ont été effectués avec JEST comme présenté lors du point 2.1. Pour ces test si j'ai donc fait uniquement des test unitaires.
+
+Voici les routes qui ont étés tests pur ```events.js```:
+
+- getEventById
+- getMySubscribedEvents
+- getAllEvents
+- uploadEventImage
+
+Concernant le fichier ```registrations.js``` uniquement la fonction ```registerToEvent``` a été testé.
+
+voici la liste des tests affectués pour chaque fonction : 
+
+## Liste succincte de tous les tests réalisés
+
+###  `getEventById`  
+-  Retourne un événement si trouvé (`200`)  
+-  Retourne une erreur `404` si l'événement est introuvable  
+-  Gère une erreur serveur (`500`)  
+
+###  `getMySubscribedEvents`  
+-  Retourne les événements auxquels l’utilisateur est inscrit (`200`)  
+-  Gère une erreur serveur (`500`)  
+
+###  `getAllEvents`  
+-  Retourne une liste d’événements avec `limit` et `offset`  
+-  Utilise les valeurs par défaut si `limit` et `offset` sont absents  
+-  Gère une erreur serveur (`500`)  
+
+###  `uploadEventImage`  
+-  Retourne une erreur `400` si aucun fichier n’est envoyé  
+-  Upload une image et retourne l’URL (`200`)  
+-  Gère une erreur lors de l’upload (`500`)  
+
+###  `registerToEvent`  
+-  Enregistre un utilisateur à un événement (`201`)  
+-  Gère une erreur serveur (`500`)
+
+Au total 11 tests sont donc effectués pour cette US
+
+il y a deux fichiers sur lesquels sont effectués ces test : ```registrations.test.js``` et ```events.test.js```
+Lien pour events.test.js : [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/controllers/events.test.js)
+Pour registrations.test.js : [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/controllers/registrations.test.js)
+
+
+Pour lancer les test : ```npm test```
 
 ## 4.2 Etudiant 2
 
