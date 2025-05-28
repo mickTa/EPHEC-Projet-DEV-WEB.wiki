@@ -213,6 +213,27 @@ Pour registrations.test.js : [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WE
 
 Pour lancer les test : ```npm test```
 
+
+## Tableau des valeurs d'input et résultats attendus
+
+| Fonction              | Cas de test                                             | Input                                                                 | Résultat attendu                                                                 |
+|-----------------------|----------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+| `getEventById`        | Événement trouvé                                         | `req.params.id = "123"`                                               | `200`, événement JSON                                                            |
+|                       | Événement non trouvé                                     | `req.params.id = "999"`                                               | `404`, `{ message: "Événement non trouvé" }`                                    |
+|                       | Erreur serveur                                           | `req.params.id = "123"` (mock erreur DB)                              | `500`, `{ error: "DB error" }`                                                  |
+| `getMySubscribedEvents` | Utilisateur inscrit à des événements                   | `req.user.id = 42`                                                    | `200`, tableau des événements                                                    |
+|                       | Erreur serveur                                           | `req.user.id = 42` (mock rejet DB)                                    | `500`, `{ error: "DB error" }`                                                  |
+| `getAllEvents`        | Avec limit et offset                                     | `req.query.limit = "2"`, `req.query.offset = "1"`                     | `200`, liste d’événements                                                        |
+|                       | Sans limit ni offset                                     | `{}`                                                                  | `200`, liste d’événements (limit 10, offset 0)                                  |
+|                       | Erreur serveur                                           | `{}` (mock rejet DB)                                                  | `500`, `{ error: "DB error" }`                                                  |
+| `uploadEventImage`    | Aucun fichier envoyé                                     | `req.file = null`                                                     | `400`, `{ error: "Aucun fichier n'a été envoyé." }`                             |
+|                       | Upload réussi                                            | `req.file.buffer = <Buffer>`                                          | `200`, `{ message: "Image téléchargée avec succès", url: "<cloudinary_url>" }`  |
+|                       | Upload échoué                                            | `req.file.buffer = <Buffer>` (mock échec Cloudinary)                  | `500`, `{ error: "Erreur lors de l'upload de l'image" }`                        |
+| `registerToEvent`     | Inscription réussie                                      | `req.user.id = 1`, `req.body.id = 100`, `req.body.organizerId = 50`   | `201`, message de succès + registration + wallet                                |
+|                       | Erreur serveur                                           | `req.user.id = 1`, `req.body.id = 100`, `req.body.organizerId = 50`   | `500`, `{ message: "Erreur serveur.", error: "DB error" }`                      |
+
+
+
 ## 4.2 Etudiant 2
 
 ## 4.3 Etudiant 3
