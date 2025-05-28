@@ -46,18 +46,26 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 _[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
 
+Le groupe a un peu tardé à s'organisé en effet, les premières semaines le projet n'avançait pas suffisamment. Nous avons mis du temps à mettre en place notre organisation et à vraiment nous concentrer sur le projet cela c'est répercuté sur toute la suite du projet car nous avons pris du retard du à ces premières semaines. Après cela nous avons décidé de faire une réunion en physique afin de mieux se répartir les tâches de voir qui souhaiter travailler sur quel us et ainsi nous avons pu commencer à réellement avancer sur le projet. Nous avons en général avancer de manière autonomes avec des points entre les cours de temps en temps pour faire un bilan ainsi que des messages pour les changements majeurs dans le code sur nos plateformes de communications.
+
 # 2. Ambiance dans le groupe
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
+
+L'ambiance dans le groupe a été bonne du début à la fin cependant le groupe a connu des difficultés. En effet, le charge de travail n'a pas été établi de manière équitable entre les personnes. Cela est dû à plusieurs facteurs notamment la répartition des tâches. Il a manqué de quelqu'un pour prendre le lead dans le groupe et parfois il y a eu une mauvaise communication et certaines personnes ne voyait pas le projet de la même manière que d'autres. De plus, au fur et à mesure je pense que l'on s'est désintéressé de l'idée principal du projet et il est plus compliqué de travaillé sur un projet qui nous intéréresse moins. De plus, Charlie a rencontré des problèmes personnels ce qui l'a mis en retard sur la réalisation de son US.
+
+Je pense qu'il aurait été plus intéréssant de faire plus de réunion en physique afin de mieux comprendre les attentes et la vision de chacun. De plus au début personne n'ai pris le "lead" du groupe et après ça il a été très compliqué d'avancer dans les temps car nous avions pris beaucoup de retard.
 
 # 3. Outils utilisés
 
 
 ## 3.1 Gestionnaire de tâches
 
-_[Explication de comment vous avez organisé votre gestionnaire de tâches.  Si vous changez en cours de route, expliquez quoi et pourquoi]_
+Pour le gestionnaîre des tâches l'unnique outil qui a été utilisé et l'outil Github Project. Au début nous avions mis les US en lien avec le projet et au fur et à mesure que le projet avancer nous nous sommes attribués des sub issue sur ces us. Les us ont été attribué à une seule personne à la fois pour éviter des confusions on a préféré éviter que plusieurs personnes travaillent sur la même us pour éviter d'avoir des problèmes de communications.
 
 ## 3.2 Gestionnaire de temps
+
+Pour le gestionnaire de temps, aucun gestionnaire de temps n'a été utilisé. il aurait été intérrésant d'en utiliser un dans notre groupe car cela aurait permis de mettre des dead lines plus efficace et de structurer le travail pour éviter les retards que nous avons rencentrés. Cependant même sans système nous avons comme su priorisé les tâches grâce à notre communication à préalable. en analysant le temps passé cela aurait pu permettre de mieux répartir les tpâches  car de la manière dont nous travaillons actuellement nous ne pouvons pas dire avec certitude j'ai travaillé X heures ce ne sont que des estimations et cela ne reflète pas forcément le travail réaliser.
 
 ## 3.3 Outils de communication et de partage
 
