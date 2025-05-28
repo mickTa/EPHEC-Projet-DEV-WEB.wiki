@@ -178,9 +178,7 @@ Voici les routes qui ont étés tests pur ```events.js```:
 
 Concernant le fichier ```registrations.js``` uniquement la fonction ```registerToEvent``` a été testé.
 
-voici la liste des tests affectués pour chaque fonction : 
-
-## Liste succincte de tous les tests réalisés
+## Liste de tous les tests réalisés
 
 ###  `getEventById`  
 -  Retourne un événement si trouvé (`200`)  
@@ -208,6 +206,7 @@ voici la liste des tests affectués pour chaque fonction :
 Au total 11 tests sont donc effectués pour cette US
 
 il y a deux fichiers sur lesquels sont effectués ces test : ```registrations.test.js``` et ```events.test.js```
+
 Lien pour events.test.js : [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/controllers/events.test.js)
 Pour registrations.test.js : [ici](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/controllers/registrations.test.js)
 
