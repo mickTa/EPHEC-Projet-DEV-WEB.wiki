@@ -196,7 +196,7 @@ La demande est annulée et aucun débit n’est effectué.
 Backend: 
 
 - Envoi de la requête de paiement [#57](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/57)
-- Création de la table payment_requests [#80]https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/80
+- Création de la table payment_requests [#80](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/80)
 
 Frontend:
 
