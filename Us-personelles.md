@@ -145,6 +145,66 @@ Frontend:
 - Génération du QR code de paiement [#16](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/16)
 - Rechargement du porte-monnaie [#15](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/15)
 
+# 3. US Perso Sydney TEXIER 
+>En tant qu’organisateur d’un événement, je souhaite pouvoir scanner un portefeuille utilisateur et lui envoyer une demande de paiement, afin de valider un achat sur place de manière rapide et sécurisée.
+
+## 3.1 Valeur pour le client :
+Offrir un système de paiement fluide, rapide et interactif pendant un événement physique. Cela permet à l’organisateur de scanner un QR Code, de saisir une commande, et d’envoyer une demande de paiement que l’utilisateur peut accepter ou refuser en direct. Ce processus améliore l’expérience utilisateur, réduit les erreurs de caisse et s’intègre de manière sécurisée avec le portefeuille lié à l’événement.
+
+## 3.2 Description :
+Une fois qu’un utilisateur est inscrit à un événement, il dispose d’un QR code unique associé à son portefeuille virtuel. Depuis l’app côté "organisateur", l’organisateur peut :
+
+* Scanner ce QR code avec son propre appareil
+
+* Récupérer les informations liées au portefeuille utilisateur (userId, eventId, walletId, etc.)
+
+* Saisir le montant et la description de la commande (ex : "2 bières")
+
+* Déclencher une requête de paiement qui est envoyée à l’utilisateur via WebSocket
+
+* L’utilisateur reçoit une notification avec la possibilité d’accepter ou refuser la demande. Ou il peut directement aller dans une section dédié ou il peut retrouver toutes ses demandes de paiements en attentes, et ainsi les accepter ou refuser.
+
+##  3.3 Références aux US liées
+
+- Génération d’un QR Code de wallet [#16](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/16)
+- Créer un portefeuille à l'utilisateur dès l'inscription à un événement [#74](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/74)
+- S'inscrire à un événement [#65](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/65)
+
+
+## 3.4 Critères d'acceptations : 
+
+```
+Étant donné que je suis un organisateur connecté à l’événement,
+Quand je scanne le QR Code d’un participant,
+Alors les informations du portefeuille doivent s’afficher sur mon écran.
+
+Quand je saisis un montant et une description, et que je confirme la demande,
+Alors une requête de paiement est enregistrée côté serveur et envoyée via socket.
+
+Quand l’utilisateur reçoit la requête,
+Il voit un écran ou une alerte lui proposant d’accepter ou refuser la demande.
+
+Quand il accepte,
+Alors le montant est débité de son portefeuille et la transaction est validée.
+
+Quand il refuse,
+La demande est annulée et aucun débit n’est effectué.
+```
+
+## 3.5 Découpage de l'US en sous tâche
+
+Backend: 
+
+- Envoi de la requête de paiement [#57](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/57)
+- Création de la table payment_requests [#80]https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/80
+
+Frontend:
+
+- Scan du portefeuille utilisateur [#55](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/55)
+- Saisie des détails de l'achat [#56](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/56)
+- Réception de la demande sur le téléphone de l'utilisateur [#58](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/58)
+
+
 
 
 
