@@ -4,8 +4,8 @@
 
 | Nom               | Pseudo Github  | US personnelle décrite |  US personelle implémentée |
 | ----------------- | -------------- | ---------------------- | -------------------------- |
-| Mickaël TALIDEC   | mickTa         | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#1-us-perso-talidec-micka%C3%ABl)]              | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/52)]                  |
-| Sydney TEXIER     | MrNobody005    | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#3-us-perso-sydney-texier)]              | [Lien US]                  |
+| Mickaël TALIDEC   | mickTa         | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#1-us-perso-talidec-micka%C3%ABl)]              | [Lien US]                  |
+| Sydney TEXIER     | MrNobody005    | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#3-us-perso-sydney-texier)]              | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/52)]                  |
 | Charlie AUBOURG   | CharlieAubourg1| [Lien US]              | [Lien US]                  |
 | Bogomir STOYANOV  | bogogod        | [[Lien US](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/Us-personelles#2-us-perso-stoyanov-bogomir)]              | [Lien US]                  |
 | Jérémie MUCHEMBLED| jeremie-78     | [Lien US]              | [Lien US]                  |
