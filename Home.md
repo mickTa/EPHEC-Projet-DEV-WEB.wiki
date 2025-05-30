@@ -25,9 +25,8 @@ L'objectif de ce projet est de développer une application mobile permettant de 
 
 ## Liens vers les outils
 
-- [Gestionnaire de tâches](https://url_to_fill)
-- [Gestionnaire de temps](https://url_to_fill)
+- [Gestionnaire de tâches](https://github.com/users/mickTa/projects/1)
 - [Fichier de suivi](https://url_to_fill)
-- [Documentation de l'API](https://url_to_fill)
+- [Documentation de l'API](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/wiki/API)
 - [Vidéo de présentation du projet final](https://url_to_fill)
 - ...
