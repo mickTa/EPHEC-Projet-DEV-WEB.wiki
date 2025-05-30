@@ -204,6 +204,54 @@ Frontend:
 - Saisie des détails de l'achat [#56](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/56)
 - Réception de la demande sur le téléphone de l'utilisateur [#58](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/58)
 
+# 4. US Perso Charlie AUBOURG
+>En tant qu'administrateur, je veux pouvoir approuver les demandes des utilisateurs souhaitant devenir organisateurs,
+
+## 4.1 Valeur pour le client :
+Permettre à un organisateur d'événement ayant le rôle d'utilisateur de demander à un administrateur d'obtenir le rôle d'organisateur afin de pouvoir créer et publier des événements sur l'application.
+
+## 4.2 Description :
+Depuis son compte sur la page profil, un utilisateur ayant le rôle "user" peut demander à devenir organisateur via un bouton, qui une fois pressé envoie une requête aux administrateurs (ayant le rôle "admin"). Celui-ci possède une page spéciale sur son compte où se trouvent toutes les demandes de changement de rôle effectuées par les users (caractérisées par l'id du user, la date d'envoi de la demande et le statut de la demande), et deux boutons permettant d'accepter ou de refuser la demande. Une fois le bouton "accepted" pressé, le statut de l'utilisateur ayant fait la demande change et ses privilèges sont mis à jour.
+
+##  4.3 Références aux US liées
+
+- Création de compte utilisateur [#1](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/1)
+
+## 4.4 Critères d'acceptations : 
+
+```
+Étant donné que je suis un utilisateur,
+Quand je clique sur le bouton pour envoyer une demande pour devenir organisateur,
+Alors cette requête doit être envoyé aux administrateurs.
+
+Étant donné que je suis un administrateur,
+
+Quand un utilisateur fait une demande,
+Je dois la voir affichée dans mon profil.
+
+Quand j'accepte une demande de changement de rôle,
+Alors l'utilisateur ayant effectué la demande doit devenir organisateur.
+
+Quand je refuse une demande de changement de rôle,
+Alors le statut de l'utilisateur ne doit pas changer.
+
+```
+
+## 4.5 Découpage de l'US en sous tâche
+
+Backend: 
+
+- Envoi de la requête de changement de rôle en cliquant sur le bouton [#82](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/82)
+- Création de la table RoleRequests [#86](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/86)
+- Récupération des demandes de changement de rôle pour les afficher côté admin [#83](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/83)
+- Refonte de la gestion des rôles [#84](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/84)
+- Ajouter des tests [#85](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/85)
+
+Frontend:
+
+- Création du bouton de demande dans la page profil des users [#82](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/82)
+- Création de la page de gestion des demandes côté administrateurs [#83](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/83)
+
 
 
 
