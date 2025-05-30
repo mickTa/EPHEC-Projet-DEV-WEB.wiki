@@ -165,7 +165,7 @@ l’intégration facile avec notre environnement de test SQLite déjà mis en pl
 
 ### Liste des scénarios E2E testés
 
-Le fichier de test userFlow.e2e.test.js contient un scénario complet simulant l'expérience d'un utilisateur classique :
+Le fichier de test [userFlow.e2e.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/e2e/userFlow.e2e.test.js) contient un scénario complet simulant l'expérience d'un utilisateur classique :
 
 | Étape | Action                                  | Endpoint          | Méthode |
 |-------|------------------------------------------|-------------------|---------|
