@@ -210,7 +210,6 @@ L'application intègre plusieurs mécanismes de sécurisation :
 * Clés et secrets stockés uniquement dans les fichiers .env (jamais dans le code client).
 * Certificats SSL avec Let's Encrypt pour les échanges chiffrés.
 * Sauvegardes manuelles PostgreSQL disponibles.
-* Sockets sécurisés (emission des events uniquement aux utilisateurs connectés identifiés).
 
 # 3. Validation de la sécurité
 
