@@ -273,7 +273,11 @@ Liste de tout les tests réalisés :
 
 ### Commande pour exécuter les tests
 
-Depuis le dossier server --> `npm test`
+Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/paymentRequestController.test.js`
+
+Capture d'écran des résultats des tests : 
+
+![image](https://github.com/user-attachments/assets/02dd3e00-a05f-48f1-bb29-6b313ed3d4d5)
 
 ### Tableau des valeurs d'inputs et résultats attendus
 
