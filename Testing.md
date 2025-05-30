@@ -150,7 +150,58 @@ Un autre fichier a été utilisé également pour faire des tests un par un c'es
 
 ## 2.3 Tests end-to-end : Bilan 
 
-[Idem] 
+### Outil utilisé
+
+Pour les tests end-to-end, nous avons utilisé Jest combiné avec Supertest.
+Supertest nous permet de simuler des appels HTTP sur notre API sans avoir à réellement lancer le serveur sur un port.
+
+Ce choix est motivé par :
+
+la compatibilité directe avec Express,
+
+la possibilité d’exécuter des scénarios utilisateurs complets (ex: inscription → login → accès protégé),
+
+l’intégration facile avec notre environnement de test SQLite déjà mis en place via NODE_ENV=test.
+
+### Liste des scénarios E2E testés
+
+Le fichier de test userFlow.e2e.test.js contient un scénario complet simulant l'expérience d'un utilisateur classique :
+
+| Étape | Action                                  | Endpoint          | Méthode |
+|-------|------------------------------------------|-------------------|---------|
+| 1     | Inscription d’un nouvel utilisateur     | `/api/users`      | POST    |
+| 2     | Connexion de l'utilisateur              | `/api/auth/login` | POST    |
+| 3     | Récupération des infos utilisateur connecté | `/api/users/me` | GET     |
+
+### Mise en œuvre technique
+
+Script dédié dans server/package.json : 
+
+```
+"scripts": {
+  "test:e2e": "jest tests/e2e"
+}
+```
+
+Chargement de l’app Express sans écoute HTTP via un fichier dédié app.js, ce qui permet d’exécuter les tests sans conflit de port :
+
+`const app = require("../../server/app");`
+
+Initialisation de la base de données temporaire avant les tests :
+
+```
+beforeAll(async () => {
+  const db = require("../../server/models/db");
+  await db.sync({ force: true });
+});
+```
+
+### Bilan
+
+* Nombre de scénarios testés : 1 scénario utilisateur complet
+* Couverture : API Auth + Users
+* Base utilisée : SQLite in-memory
+* Lien vers le fichier de test : userFlow.e2e.test.js
 
 # 3. Rapport de test et interprétation
 
