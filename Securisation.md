@@ -220,20 +220,54 @@ L'application intègre plusieurs mécanismes de sécurisation :
 
 - Des scripts de test API (fileTester.js) permettent d’automatiser des scénarios de sécurité (ex. modification de mot de passe, accès interdit).
 
+- Néanmoins aucun pentest de notre application n'a été effectué
+
 # 4. Cadre légal
 
 ## 4.1 Contraintes légales
 
 [Présentation des contraintes légales s'appliquant à votre application]
 
+Le projet traite des données personnelles (nom, email, etc.), ce qui implique :
+
+- RGPD 
+- Loi belge sur la vie privée
+- Consentement explicite pour la collecte et l’utilisation des données
+
 ## 4.2 Mise en oeuvre de ces contraintes
 
 [Explication de ce qui a été mis en place pour respecter le cadre légal dans le cadre de ce projet]
+
+- Mot de passe stocké de manière hachée (bcrypt)
+- Rôle minimal attribué par défaut (USER)
+- Upload d’image protégé et filtré
+- Suppression des routes sensibles en production
+
 
 # 5. Bilan et Limites
 
 [D'après vous, est-ce que la sécurisation mise en place est suffisante? Pourquoi? Quelles sont les limites ? Et les améliorations à envisager ?]
 
+### Points positifs :
+
+- Séparation stricte frontend / backend
+- Authentification robuste avec JWT
+- Gestion des rôles conforme au principe de moindre privilège
+- Logs centralisés via Firestore
+- Protection active avec Fail2ban
+
+### Limites :
+
+- Pas de tests de charge ou d’attaque DoS formels
+- Pas de vérification de la signature de l’APK pour détecter les modifications
+- Gestion des dépendances encore perfectible (certaines sont obsolètes)
+
+### Améliorations envisagées :
+
+- Signature automatique de l’APK et obfuscation du code
+- Mise en place de CI/CD 
+- Ajout d’un système de journalisation avancé avec alertes 
+- Implémentation d’une politique de suppression/export des données utilisateur (RGPD)
 
 
 
