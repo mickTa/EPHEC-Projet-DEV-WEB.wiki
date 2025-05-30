@@ -234,7 +234,62 @@ Pour lancer les test : ```npm test```
 
 
 
-## 4.2 Etudiant 2
+## 4.2 Sydney TEXIER
+
+J’ai rédigé des tests unitaires sur le contrôleur paymentRequestController.js, responsable de la création, l’acceptation et le rejet de demandes de paiements. L’objectif était de garantir le bon fonctionnement des différentes branches de logique (succès, erreurs serveur, erreurs de validation, absence de socket…).
+
+Ces tests utilisent Jest avec des mocks manuels pour les dépendances critiques (models, socket, etc.).
+
+Lien vers le fichier de test --> [paymentRequestController.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/paymentRequestController.test.js)
+
+Le nombre total de tests réalisés dans ce fichier est : `10`
+
+Liste des fonctions testés : 
+
+* create
+* accept
+* reject
+
+Liste de tout les tests réalisés : 
+
+`create`
+
+* Crée une demande et l'émet via Socket.IO (201)
+* Crée une demande mais sans socket (201, pas d'émission)
+* Ne fait rien si `to().emit` est `undefined`
+* Gère une erreur Sequelize (500)
+
+`accept`
+
+* Accepte une demande valide et débite le wallet (`200`)
+* Retourne `404` si la demande n’existe pas
+* Retourne `400` si la demande a déjà été acceptée
+
+`reject`
+
+* Rejette une demande valide (`200`)
+* Retourne `500` si erreur Sequelize
+* Peut être étendu à `400` si la demande est déjà traitée (test complémentaire possible)
+
+### Commande pour exécuter les tests
+
+Depuis le dossier server --> `npm test`
+
+### Tableau des valeurs d'inputs et résultats attendus
+
+| Fonction   | Cas de test                        | Input                                                                     | Résultat attendu                                                  |
+|------------|-------------------------------------|----------------------------------------------------------------------------|-------------------------------------------------------------------|
+| `create`   | Émission via socket OK              | userId avec socket ID mappé, `emit()` fonctionne                          | `201`, `emit("newPaymentRequest", data)`                         |
+|            | Pas de socket enregistré            | userId non présent dans `userSockets`                                     | `201`, aucun `emit`                                              |
+|            | `to()` retourne `undefined`         | socketId mappé mais `io.to(socketId)` retourne undefined                  | `201`, aucun `emit`                                              |
+|            | Erreur Sequelize simulée            | `PaymentRequest.create` rejetée par une erreur                            | `500`, `{ error: "Erreur lors de la création de la demande" }`  |
+| `accept`   | Acceptation réussie                 | Demande `pending`, `Wallet.debit()` OK                                    | `200`, status devient `"accepted"`                               |
+|            | Demande non trouvée                 | `findByPk` retourne `null`                                                | `404`, `{ error: "Demande introuvable" }`                        |
+|            | Demande déjà acceptée              | status ≠ `pending`                                                        | `400`, `{ error: "Cette demande a déjà été traitée." }`         |
+| `reject`   | Rejet de la demande OK              | Demande trouvée, status `pending`                                         | `200`, status devient `"rejected"`                               |
+|            | Erreur Sequelize                    | `findByPk` rejetée                                                        | `500`, `{ error: "Erreur lors du refus" }`                       |
+
+
 
 ## 4.3 Etudiant 3
 
