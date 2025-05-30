@@ -180,14 +180,45 @@ ignoreregex =
 
 ## 1.5 Diagramme de flux de données
 
+### Circulation des données entre les différents composants
+
+```
+[Client Mobile (APK)] <--HTTPS--> [API Express.js sur VPS] <---> [PostgreSQL]
+                                      |
+                                      v
+                             [Firebase Cloud Firestore]
+                                      |
+                                      v
+                             [Socket.IO en temps réel]
+
+```
+
+* Les requêtes API passent uniquement par HTTPS.
+* Les logs des connexions sont envoyés vers Firebase.
+* Les notifications en temps réel (paiements) sont gérées via Socket.IO.
 
 # 2. Sécurisation
 
 [Tout ce qui a été mis en place pour sécuriser l'application, le serveur, la DB, ... ]
 
+L'application intègre plusieurs mécanismes de sécurisation : 
+
+* Authentification JWT sécurisée côté serveur.
+* Middleware de vérification des rôles (USER, ORGANIZER, ADMIN).
+* Validation d’input côté serveur pour éviter les injections.
+* API (hébergé dans le VPS) protégée par Fail2ban, firewall, et limitations de requêtes.
+* Clés et secrets stockés uniquement dans les fichiers .env (jamais dans le code client).
+* Certificats SSL avec Let's Encrypt pour les échanges chiffrés.
+* Sauvegardes manuelles PostgreSQL disponibles.
+* Sockets sécurisés (emission des events uniquement aux utilisateurs connectés identifiés).
+
 # 3. Validation de la sécurité
 
 [Avez-vous utilisé des outils de vérification de la sécurité de votre application?  Ou avez-vous demandé ou effectué un "pentest" de votre application, par ex. avec un autre groupe? ] 
+
+- Utilisation de tests unitaires avec Jest pour tester la robustesse des endpoints sensibles (auth, users, paymentRequests, events, etc.).
+
+- Des scripts de test API (fileTester.js) permettent d’automatiser des scénarios de sécurité (ex. modification de mot de passe, accès interdit).
 
 # 4. Cadre légal
 
