@@ -18,3 +18,5 @@ Elle doit contenir dans cet ordre :
 6) montrer et expliquer ce qui a été mis en place pour tester
 
 # 1. Liens vers les vidéos personnelles
+
+Vidéo de présentation TALIDEC Mickaël : [ici](https://youtu.be/L7qDcFQpzP4)
