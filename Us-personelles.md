@@ -28,7 +28,7 @@ Fournir également (probablement dans le gestionnaire de tâches) avant d'implé
 - la **complexité/durée** estimée, pour aider à planifier le développement et pour comparer par la suite avec l'effort réellement apporté
 
 # 1. US Perso TALIDEC Mickaël
-
+- [Vidéo de présentation ](https://youtu.be/L7qDcFQpzP4)
 >En tant qu'utilisateur, je souhaite pouvoir m'inscrire à un événement afin d'obtenir un porte-monnaie virtuel lié à cet événement.
 
 ## 1.1 Valeur pour le client :
