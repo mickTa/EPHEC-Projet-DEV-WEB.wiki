@@ -20,4 +20,5 @@ Elle doit contenir dans cet ordre :
 # 1. Liens vers les vidéos personnelles
 
 Vidéo de présentation TALIDEC Mickaël : [ici](https://youtu.be/L7qDcFQpzP4)
+
 Vidéo de présentation STOYANOV Bogomir : [ici](https://youtu.be/4MTmkKt4mo8)
