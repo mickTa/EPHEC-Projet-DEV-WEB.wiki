@@ -22,3 +22,5 @@ Elle doit contenir dans cet ordre :
 Vidéo de présentation TALIDEC Mickaël : [ici](https://youtu.be/L7qDcFQpzP4)
 
 Vidéo de présentation STOYANOV Bogomir : [ici](https://youtu.be/4MTmkKt4mo8)
+
+Vidéo de présentation TEXIER Sydney : [ici](https://teams.microsoft.com/l/message/19:d09cbcadc0114a06acd5d90b5f1516b4@thread.tacv2/1749400584852?tenantId=21936fc0-be19-4e1b-ad89-4def5c23b4cb&groupId=2b28ae99-ba36-47de-8b44-8af308a53abf&parentMessageId=1749400584852&teamName=Dev%20III%20-%20Etudiants%202025&channelName=X03-Ev%C3%A9nements&createdTime=1749400584852&ngc=true)
