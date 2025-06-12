@@ -392,5 +392,39 @@ Liste de tous les tests réalisés :
 
 Tous les tests ont été validés avec succès, couvrant les cas principaux et les erreurs potentielles. Ce dispositif nous permet de garantir un comportement stable et sécurisé de l’application, notamment dans des scénarios critiques comme le paiement via QR code ou la gestion de crédits utilisateur.
 
-## 4.4 Etudiant 4
+## 4.4 Charlie AUBOURG
 
+J’ai rédigé des tests unitaires sur les contrôleurs users.js, responsable des utilisateurs et RoleRequests.js, qui gère les demandes de changement de rôle. L’objectif était de garantir le bon fonctionnement des différentes branches de logique.
+
+Ces tests utilisent Jest avec des mocks manuels pour les dépendances critiques.
+
+Lien vers les fichiers de test --> [users.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/users.test.js)
+[roleRequests.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/roleRequests.test.js)
+
+Nombre total de tests réalisés dans roleRequests.test.js : `8`
+
+Liste de tout les tests réalisés sur roleRequests : 
+
+`getAll`
+
+* Retourne une erreur si non authentifié (404)
+* Doit retourner toutes les requêtes si trouvées (200)
+
+`getByUser`
+
+* Retourne une erreur si non authentifié (404)
+* Doit retourner une requête si trouvée (200)
+
+`acceptRequest`
+
+* Retourne une erreur si non authentifié (404)
+* Doit accepter la requête (200)
+
+`rejectRequest`
+
+* Retourne une erreur si non authentifié (404)
+* Doit refuser la requête (200)
+
+### Commande pour exécuter les tests
+
+Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/roleRequests.test.js`
