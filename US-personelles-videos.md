@@ -24,3 +24,5 @@ Vidéo de présentation TALIDEC Mickaël : [ici](https://youtu.be/L7qDcFQpzP4)
 Vidéo de présentation STOYANOV Bogomir : [ici](https://youtu.be/4MTmkKt4mo8)
 
 Vidéo de présentation TEXIER Sydney : [ici](https://drive.google.com/file/d/1uRkmivy3ThsYJdt5I_LMtumVMhru3ajI/view)
+
+Vidéo de présentation Jérémie MUCHEMBLED : [ici](https://youtu.be/MdL9nUZU6U8)
