@@ -350,7 +350,7 @@ Capture d'écran des résultats des tests :
 
 J’ai mis en place des tests unitaires sur deux modules principaux de notre projet : le module wallets.js (gestion des portefeuilles) et le module qrCodeGenerator.js (génération et déchiffrement sécurisé de QR codes). L’objectif était de valider le comportement métier côté serveur, garantir la fiabilité de la logique financière et assurer la sécurité de l’échange de données via QR code.
 
-###Tests sur le module QR Code [qrCode.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/qrCode.test.js)
+### Tests sur le module QR Code [qrCode.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/qrCode.test.js)
 
 Ces tests couvrent la logique de génération et de déchiffrement d’un QR code chiffré contenant les données d’un portefeuille. Le QR est encodé avec AES-256 et signé par HMAC SHA256 pour garantir l’intégrité et la confidentialité.
 Les tests incluent aussi des cas limites et de sécurité.
@@ -369,7 +369,7 @@ Liste de tous les tests réalisés :
 * Gère le cas où la clé de chiffrement est absente
 * Gère un format incorrect du payload QR (pas 3 segments)
 
-###Tests sur le module Wallet [wallet.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/wallets.test.js)
+### Tests sur le module Wallet [wallet.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/wallets.test.js)
 
 Les tests réalisés sur ce module permettent de valider la logique de débit, de création de portefeuille et d’ajout de fonds. Ils simulent les différents scénarios possibles de gestion de solde utilisateur.
 
