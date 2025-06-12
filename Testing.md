@@ -398,10 +398,11 @@ J’ai rédigé des tests unitaires sur les contrôleurs users.js, responsable d
 
 Ces tests utilisent Jest avec des mocks manuels pour les dépendances critiques.
 
-Lien vers les fichiers de test --> [users.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/users.test.js)
+Lien vers les fichiers de test --> [users.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/users.test.js); 
 [roleRequests.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/roleRequests.test.js)
 
-Nombre total de tests réalisés dans roleRequests.test.js : `8`
+Nombre total de tests réalisés dans roleRequests.test.js : `8`  
+
 Nombre total de tests réalisés dans users.test.js : `6`
 
 Liste de tout les tests réalisés sur roleRequests : 
@@ -426,7 +427,7 @@ Liste de tout les tests réalisés sur roleRequests :
 * Retourne une erreur si non authentifié (404)
 * Doit refuser la requête (200)
 
-
+  
 Liste de tout les tests réalisés sur users : 
 
 `getUserById`
@@ -443,6 +444,7 @@ Liste de tout les tests réalisés sur users :
 
 ### Commande pour exécuter les tests
 
-Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/roleRequests.test.js`
+Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/roleRequests.test.js`  
+`npm test -- server/tests/users.test.js`  
 
 
