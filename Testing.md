@@ -346,7 +346,51 @@ Capture d'écran des résultats des tests :
 
 
 
-## 4.3 Etudiant 3
+## 4.3 Bogomir STOYANOV
+
+J’ai mis en place des tests unitaires sur deux modules principaux de notre projet : le module wallets.js (gestion des portefeuilles) et le module qrCodeGenerator.js (génération et déchiffrement sécurisé de QR codes). L’objectif était de valider le comportement métier côté serveur, garantir la fiabilité de la logique financière et assurer la sécurité de l’échange de données via QR code.
+
+###Tests sur le module QR Code [qrCode.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/qrCode.test.js)
+
+Ces tests couvrent la logique de génération et de déchiffrement d’un QR code chiffré contenant les données d’un portefeuille. Le QR est encodé avec AES-256 et signé par HMAC SHA256 pour garantir l’intégrité et la confidentialité.
+Les tests incluent aussi des cas limites et de sécurité.
+
+Nombre total de tests réalisés dans ce fichier : 5
+
+Liste des fonctions testées :
+*generateWalletQRCode()
+*decryptWalletQRCode()
+
+Liste de tous les tests réalisés :
+
+*Génère un QR valide et le déchiffre correctement
+*Détecte un QR expiré et retourne une erreur explicite
+*Détecte une falsification de signature
+*Gère le cas où la clé de chiffrement est absente
+*Gère un format incorrect du payload QR (pas 3 segments)
+
+###Tests sur le module Wallet [wallet.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/wallets.test.js)
+
+Les tests réalisés sur ce module permettent de valider la logique de débit, de création de portefeuille et d’ajout de fonds. Ils simulent les différents scénarios possibles de gestion de solde utilisateur.
+
+Nombre total de tests réalisés dans ce fichier : 7
+
+Liste des fonctions testées :
+*Wallet.debit(walletId, amount)
+*NewWallet()
+*AddMoney()
+*ChargeWallet()
+
+Liste de tous les tests réalisés :
+*Débite correctement si les fonds sont suffisants
+*Retourne une erreur si le portefeuille est introuvable
+*Refuse la transaction en cas de fonds insuffisants
+*Crée un portefeuille avec succès
+*Ajoute de l’argent sur un portefeuille existant
+*Gère le cas d’un portefeuille inexistant lors d’un ajout de fonds
+*Effectue une opération de paiement en déduisant le montant si possible
+
+Tous les tests ont été validés avec succès, couvrant les cas principaux et les erreurs potentielles. Ce dispositif nous permet de garantir un comportement stable et sécurisé de l’application, notamment dans des scénarios critiques comme le paiement via QR code ou la gestion de crédits utilisateur.
 
 ## 4.4 Etudiant 4
 
