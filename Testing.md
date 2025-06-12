@@ -358,16 +358,16 @@ Les tests incluent aussi des cas limites et de sécurité.
 Nombre total de tests réalisés dans ce fichier : 5
 
 Liste des fonctions testées :
-*generateWalletQRCode()
-*decryptWalletQRCode()
+* generateWalletQRCode()
+* decryptWalletQRCode()
 
 Liste de tous les tests réalisés :
 
-*Génère un QR valide et le déchiffre correctement
-*Détecte un QR expiré et retourne une erreur explicite
-*Détecte une falsification de signature
-*Gère le cas où la clé de chiffrement est absente
-*Gère un format incorrect du payload QR (pas 3 segments)
+* Génère un QR valide et le déchiffre correctement
+* Détecte un QR expiré et retourne une erreur explicite
+* Détecte une falsification de signature
+* Gère le cas où la clé de chiffrement est absente
+* Gère un format incorrect du payload QR (pas 3 segments)
 
 ###Tests sur le module Wallet [wallet.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/wallets.test.js)
 
@@ -376,19 +376,19 @@ Les tests réalisés sur ce module permettent de valider la logique de débit, d
 Nombre total de tests réalisés dans ce fichier : 7
 
 Liste des fonctions testées :
-*Wallet.debit(walletId, amount)
-*NewWallet()
-*AddMoney()
-*ChargeWallet()
+* Wallet.debit(walletId, amount)
+* NewWallet()
+* AddMoney()
+* ChargeWallet()
 
 Liste de tous les tests réalisés :
-*Débite correctement si les fonds sont suffisants
-*Retourne une erreur si le portefeuille est introuvable
-*Refuse la transaction en cas de fonds insuffisants
-*Crée un portefeuille avec succès
-*Ajoute de l’argent sur un portefeuille existant
-*Gère le cas d’un portefeuille inexistant lors d’un ajout de fonds
-*Effectue une opération de paiement en déduisant le montant si possible
+* Débite correctement si les fonds sont suffisants
+* Retourne une erreur si le portefeuille est introuvable
+* Refuse la transaction en cas de fonds insuffisants
+* Crée un portefeuille avec succès
+* Ajoute de l’argent sur un portefeuille existant
+* Gère le cas d’un portefeuille inexistant lors d’un ajout de fonds
+* Effectue une opération de paiement en déduisant le montant si possible
 
 Tous les tests ont été validés avec succès, couvrant les cas principaux et les erreurs potentielles. Ce dispositif nous permet de garantir un comportement stable et sécurisé de l’application, notamment dans des scénarios critiques comme le paiement via QR code ou la gestion de crédits utilisateur.
 
