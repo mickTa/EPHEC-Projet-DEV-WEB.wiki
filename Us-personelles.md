@@ -252,48 +252,29 @@ Frontend:
 - Création du bouton de demande dans la page profil des users [#82](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/82)
 - Création de la page de gestion des demandes côté administrateurs [#83](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/83)
 
+# 5. US Perso Jérémie MUCHEMBLED
+>En tant qu’organisateur, je souhaite pouvoir modifier les informations d’un événement que j’ai déjà créé.
 
+## 5.1 Valeur pour le client :
+Permettre à un organisateur d'événement de pouvoir modifier les évenemets qu'il organise.
 
+## 5.2 Description :
+Depuis son compte sur la page profil, un utilisateur ayant le rôle "organizer" voit les évenements qu'il a au préalable créés. Il peut alors accéder à une page sur laquelle il pourra modifierles informations de l'évenement. Ces modifications deront ensuite enregistrées.
 
+##  5.3 Références aux US liées
 
+- Création d'évenements [#6](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/issues/6)
 
+## 5.4 Critères d'acceptations : 
 
+```
+- L’organisateur doit pouvoir modifier les informations (nom, description, lieu, date).
+- Un événement mis à jour doit être sauvegardé dans la base de données.
+- Un message de confirmation doit apparaître après modification.
 
+```
 
+## 5.5 Découpage de l'US en sous tâche
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- Ajouter une interface de gestion pour l'organisateur.
+- Implémenter la logique de modification d’événement.
