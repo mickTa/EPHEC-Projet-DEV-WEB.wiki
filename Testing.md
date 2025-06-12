@@ -402,6 +402,7 @@ Lien vers les fichiers de test --> [users.test.js](https://github.com/mickTa/EPH
 [roleRequests.test.js](https://github.com/mickTa/EPHEC-Projet-DEV-WEB/blob/main/server/tests/roleRequests.test.js)
 
 Nombre total de tests réalisés dans roleRequests.test.js : `8`
+Nombre total de tests réalisés dans users.test.js : `6`
 
 Liste de tout les tests réalisés sur roleRequests : 
 
@@ -425,6 +426,23 @@ Liste de tout les tests réalisés sur roleRequests :
 * Retourne une erreur si non authentifié (404)
 * Doit refuser la requête (200)
 
+
+Liste de tout les tests réalisés sur users : 
+
+`getUserById`
+
+* Doit retourner un user si trouvé
+* Doit retourner 404 si user non trouvé
+* Doit gérer une erreur serveur (500)
+
+`requestRole`
+
+* Doit retourner une 401 si user non authentifié
+* Doit retourner une 200 dans le cas nominal
+* Doit gérer une erreur serveur (500)
+
 ### Commande pour exécuter les tests
 
 Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/roleRequests.test.js`
+
+
