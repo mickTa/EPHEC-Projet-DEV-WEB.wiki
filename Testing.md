@@ -447,4 +447,26 @@ Liste de tout les tests réalisés sur users :
 Exécuter cette commande à la racine ou dans le dossier server du projet --> `npm test -- server/tests/roleRequests.test.js`  
 `npm test -- server/tests/users.test.js`  
 
+## 4.5 Jérémie MUCHEMBLED
 
+Les routes `getMyOrganizedEvents` et `UpdateEvent` de `event.js` sont téstées.  
+Les test sont disponibles [ici](https://github.com/jeremie-78/events_tests/blob/main/events.test.js)
+
+## Liste de tous les tests réalisés  
+
+### `getMyOrganizedEvents`
+-- Recherche dans la base de données, retourne un code 200 en cas de succès
+-- Retourne un code 500 sinon
+
+### `UpdateEvent`
+-- Recherche l'évenement dans la ase de données, le modifie -> code 200.
+-- Code 500 en cas d'erreur
+
+## Tableau des valeurs d'input et résultats attendus
+
+| Fonction              | Cas de test                                             | Input                                                                 | Résultat attendu                                                                 |
+|-----------------------|----------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------------------------------------|
+|`getMyOrganizedEvents`|Requète BDD OK|`req.user.id=1`|Code 200, évenements en JSON|
+||Erreur BDD|`req.user.id=2`,`Error("DB error")`|Code 500|
+|`UpdateEvent`|Recherche OK et mise à jour|`req.body`: `{ id: 1, name: "newTitle" }`|Code 200|
+||Erreur|`req.body` : `{id:1,name:"Test"}`|Code 500|
