@@ -455,12 +455,12 @@ Les test sont disponibles [ici](https://github.com/jeremie-78/events_tests/blob/
 ## Liste de tous les tests réalisés  
 
 ### `getMyOrganizedEvents`
--- Recherche dans la base de données, retourne un code 200 en cas de succès
--- Retourne un code 500 sinon
+- Recherche dans la base de données, retourne un code 200 en cas de succès
+- Retourne un code 500 sinon
 
 ### `UpdateEvent`
--- Recherche l'évenement dans la ase de données, le modifie -> code 200.
--- Code 500 en cas d'erreur
+- Recherche l'évenement dans la ase de données, le modifie -> code 200.
+- Code 500 en cas d'erreur
 
 ## Tableau des valeurs d'input et résultats attendus
 
